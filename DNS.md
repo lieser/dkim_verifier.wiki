@@ -1,0 +1,26 @@
+At the moment you can chose between two resolvers, the [JavaScript DNS library ](./DNS#javascript-dns-library) and [libunbound](./DNS#libunbound).
+
+If you have `Get DNS servers from OS configuration` enabled, the resolvers will first try to use the DNS servers configured in the OS. If this does not work, the configured `DNS name servers` in the add-on options are used as fallback.
+
+You can configure more than one DNS server by separating them with a ";".
+
+# JavaScript DNS library
+
+Note that this resolver can only connect via TCP to the DNS servers, not UDP. So if use this resolver, make sure your configured DNS servers accept queries over TCP. DNS servers who accept TCP connections are for example the [Google Public DNS servers](https://developers.google.com/speed/public-dns/) `8.8.8.8` and `8.8.4.4`.
+
+The resolver will wait the time specified in `DNS connect timeout` for an answer from the DNS server. If no answer is received, the DNS server is marked as being down, and the next DNS Server is tried. At the start of Thunderbird, or the changing of the DNS servers in the option, all DNS servers are marked as alive.
+
+# libunbound
+
+For this resolver to work, you need the [libunbound](http://unbound.net/documentation/libunbound.html) libraray, and set the correct path to it. Note that at the moment, the preferences are only loaded at the first resolve by libunbound. So in most cases, changing of the DNS preferences requires a restart of Thunderbird.
+
+libunbound supports DNSSEC. The used trust anchor can be set by the `extensions.dkim_verifier.dns.dnssec.trustAnchor` preference. Under the advanced options, you can specify how a DKIM key that was not signed by DNSSEC should be treated. You can also mark stored DKIM keys subsequently as being secure.
+
+### Advanced options
+With the string preference `extensions.dkim_verifier.dns.libunbound.conf`, you can specify a [unbound.conf](http://unbound.net/documentation/unbound.conf.html) file to be loaded through `ub_ctx_config`.
+
+With the integer preference `extensions.dkim_verifier.dns.ub_ctx_debuglevel`, you can specify a debug level to be set through `ub_ctx_debuglevel`.
+
+### Use the libunbound libraray in DNSSEC Validator (only Windows)
+Under Windows, the version 2.0.1 of the [DNSSEC Validator add-on](https://addons.mozilla.org/thunderbird/addon/dnssec-validator/) includes the libunbound libraray.
+To use the included library, download the add-on from the [AMO website](https://addons.mozilla.org/thunderbird/addon/dnssec-validator/versions) or the [add-on homepage](http://www.dnssec-validator.cz/pages/download.html) and install it in Thunderbird. Then set the path to libunbound to `extensions/dnssec@nic.cz/plugins/ub_ds_windows-x86.dll` and enable `Path relative to profile directory`. Note that the DNSSEC Validator add-on must only be installed, not enabled for this to work.
