@@ -1,0 +1,27 @@
+This add-on verifies [DKIM signatures](http://en.wikipedia.org/wiki/DomainKeys_Identified_Mail) according to the [RFC 6376](http://tools.ietf.org/html/rfc6376).
+The result of the verification is shown in the e-mail header, and optionally by a status bar, highlighting the sender's address or a tooltip for the From header.
+
+Additionally, some actions, like the re-verification of the DKIM signatue, are available through the "Other Actions" drop-down menu in the e-mail header. Also, sign rules can be used to specify that certain e-mails should always be signed. More about sign rules [here](./Sign-rules).
+
+Details about the DNS options are available [here](./DNS).
+
+# Download
+The add-on can be downloaded from https://addons.mozilla.org/addon/dkim-verifier/ or https://github.com/lieser/dkim_verifier/releases.
+The source code is available at https://github.com/lieser/dkim_verifier
+
+# Support / Bug report
+Support is given at https://github.com/lieser/dkim_verifier/issues, http://forums.mozillazine.org/viewtopic.php?f=48&t=2704121 or by e-mail to dkim.verifier.addon@gmail.com (in English or German).
+
+The preferred way to report bugs is by creating an issue at https://github.com/lieser/dkim_verifier/issues.
+
+If debug information is needed, enabling of debugging in the advanced options is sufficient in most cases. Details about the available debug options can be found [here](./Debug).
+
+# FAQ
+#### The first verification after Thunderbird start takes more than 10 sec
+The add-on probably fails to connect to the first DNS server. Disable the loading of DNS servers from the OS configuration (this are tried first) and only include in the "DNS name server" field working DNS servers. More info about the DNS options can be found [here](./DNS).
+
+#### DKIM and mailing list
+Most mailing list are breaking DKIM signatures by editing the subject or adding a footer. You can hide the DKIM header for this e-mails by adding a sign rule (more about it [here](./Sign-rules#hide-invalid-signatures-from-e-mails-received-through-a-mailing-list)).
+
+#### All or almost all e-mails with DKIM signature show _wrong body hash_
+Besides a bug, it may also be your mail provider, altering the incoming e-mails, for example by changing the encoding of the e-mail. Currently, the only known mail provider to do so is Verizon (USA). If you are not certain that the problem is caused by the mail provider, please report the issue and send some of the invalid e-mails as saved .eml files to dkim.verifier.addon@gmail.com, so I can try to find out that the problem is. If you don't have such an e-mail without personal information that you don't want me to see, I could also first send you a signed e-mail.
