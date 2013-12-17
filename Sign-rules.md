@@ -14,7 +14,7 @@ Will be matched against the list-id, if the e-mail was received through an e-mai
 Will be matched against the From address. Use an '*' to match zero or more characters.
 
 ### SDID
-The domain by which the e-mails should be signed. If this is left empty, every SDID is allowed.
+The domain by which the e-mails should be signed. If this is left empty, every SDID is allowed. More than one domain can be specified by separating them with a space.
 
 ### Rule type
 The type of the rule.
@@ -26,6 +26,20 @@ The type of the rule.
 ### Priority
 The priority of the rule. If more than one rule matches, the one with the highest priority is used.
 
+The default priorities are:
+
+| | Priority |
+|---|---|
+| Auto inserted rules of type 1 | 1100 |
+| Default rules of type 1; used for e-mail providers | 2000 |
+| User inserted rules of type 3 | 2050 |
+| Default rules of type 1 | 2100 |
+| Default rules of type 1; used for different SDID for subdomains | 2110 |
+| Default rules of type 2 | 2200 |
+| User inserted rules of type 1 | 3100 |
+| User inserted rules of type 2 | 3200 |
+
+
 ### Enabled
 1 if the rule is enabled, 0 if it is disabled.
 
@@ -35,18 +49,18 @@ The priority of the rule. If more than one rule matches, the one with the highes
 
 Normally a warning is shown if the from address is not in the SDID of the signature. You can disable this for specific addressees by adding a rule.
 
-For example, for an email from *amo-editors@mozilla.org* and signed by *email-od.com*, add the following rule:
+For example, for an email from *amo-editors@mozilla.org* signed by *email-od.com*, add the following rule:
 * Domain: "mozilla.org"
 * List-Id: ""
 * From: "amo-editors@mozilla.org"
 * SDID: "email-od.com"
 * Rule type: "Must be signed (1)" or "Can be signed (2)"
-* Priority: Will be automatically selected based on the Rule type. Normally there should be no need to change this. But if for some reason you need to, you can change the priority after you have added the rule.
+* Priority: Will be automatically selected based on the Rule type. Normally there should be no need to change this. But if for some reason you need to, you can manually set the priority or change it after you have added the rule.
 * Enabled: true
 
 ## Hide invalid signatures from e-mails received through a mailing list
 
-Mailing list often change the subject or are adding a footer to the message body, and thus breaking the DKIM signature. If you don't want to hide invalid signatures completely, you can add a rule to hide invalid signatures only then received through a specific mailing list.
+Mailing list often change the subject or are adding a footer to the message body, and thus breaking the DKIM signature. If you don't want to hide invalid signatures completely, you can manually set the priority or change it after you have added the rule.
 
 For example, for a mailing list with the List-Id header "*List-Id: a mailing list &lt;list.example.com&gt;*", add the following rule:
 * Domain: ""
