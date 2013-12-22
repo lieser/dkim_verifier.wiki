@@ -1,7 +1,7 @@
 This add-on verifies [DKIM signatures](http://en.wikipedia.org/wiki/DomainKeys_Identified_Mail) according to the [RFC 6376](http://tools.ietf.org/html/rfc6376).
 The result of the verification is shown in the e-mail header, and optionally by a status bar, highlighting the sender's address or a tooltip for the From header.
 
-Additionally, some actions, like the re-verification of the DKIM signatue, are available through the "Other Actions" drop-down menu in the e-mail header. Also, sign rules can be used to specify that certain e-mails should always be signed. More about sign rules [here](./wiki/Sign-rules).
+Additionally, some actions, like the re-verification of the DKIM signature, are available through the "Other Actions" drop-down menu in the e-mail header. Also, sign rules can be used to specify that certain e-mails should always be signed. More about sign rules [here](./wiki/Sign-rules).
 
 Details about the DNS options are available [here](./wiki/DNS).
 
