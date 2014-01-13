@@ -60,7 +60,7 @@ For example, for an email from *amo-editors@mozilla.org* signed by *email-od.com
 
 ## Hide invalid signatures from e-mails received through a mailing list
 
-Mailing list often change the subject or are adding a footer to the message body, and thus breaking the DKIM signature. If you don't want to hide invalid signatures completely, you can manually set the priority or change it after you have added the rule.
+Mailing list often change the subject or are adding a footer to the message body, and thus breaking the DKIM signature. If you don't want to hide invalid signatures completely, you can add a rule to hide invalid signatures only then received through a specific mailing list.
 
 For example, for a mailing list with the List-Id header "*List-Id: a mailing list &lt;list.example.com&gt;*", add the following rule:
 * Domain: ""
