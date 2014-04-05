@@ -3,7 +3,7 @@ The result of the verification is shown in the e-mail header, and optionally by 
 
 Additionally, some actions, like the re-verification of the DKIM signature, are available through the "Other Actions" drop-down menu in the e-mail header. Also, sign rules can be used to specify that certain e-mails should always be signed. More about sign rules [here](./Sign-rules).
 
-Details about the DNS options are available [here](./DNS).
+A description of the available add-on options can be found [here](./Options).
 
 # Download
 The add-on can be downloaded from https://addons.mozilla.org/addon/dkim-verifier/ or https://github.com/lieser/dkim_verifier/releases.
