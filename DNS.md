@@ -32,5 +32,11 @@ With the string preference `extensions.dkim_verifier.dns.libunbound.conf`, you c
 With the integer preference `extensions.dkim_verifier.dns.ub_ctx_debuglevel`, you can specify a debug level to be set through `ub_ctx_debuglevel`.
 
 ### Use the libunbound libraray in DNSSEC Validator (only Windows)
-Under Windows, the version 2.0.1 of the [DNSSEC Validator add-on](https://addons.mozilla.org/thunderbird/addon/dnssec-validator/) includes the libunbound libraray.
-To use the included library, download the add-on from the [AMO website](https://addons.mozilla.org/thunderbird/addon/dnssec-validator/versions) or the [add-on homepage](http://www.dnssec-validator.cz/pages/download.html) and install it in Thunderbird. Then set the path to libunbound to `extensions/dnssec@nic.cz/plugins/ub_ds_windows-x86.dll` and enable `Path relative to profile directory`. Note that the DNSSEC Validator add-on must only be installed, not enabled for this to work.
+Under Windows, the [DNSSEC Validator add-on](https://addons.mozilla.org/thunderbird/addon/dnssec-validator/) includes the libunbound libraray since version 2.0.1.
+To use the included library, download the add-on from the [AMO website](https://addons.mozilla.org/thunderbird/addon/dnssec-validator/versions) or the [add-on homepage](http://www.dnssec-validator.cz/pages/download.html) and install it in Thunderbird. Then enable `Path relative to profile directory` and set the path to libunbound according to the installed version of DNSSEC Validator.
+
+**Version 2.0.1**: `extensions/dnssec@nic.cz/plugins/ub_ds_windows-x86.dll`
+
+**Version 2.1.0 and 2.1.1**: `extensions/dnssec@nic.cz/plugins/DANEcore-windows-x86.dll` or `extensions/dnssec@nic.cz/plugins/DNSSECcore-windows-x86.dll`
+
+Note that the DNSSEC Validator add-on must only be installed, not enabled for this to work.
