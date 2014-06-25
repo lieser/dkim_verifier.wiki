@@ -49,6 +49,11 @@ Available options (example for an e-mail from _from<span></span>@subdomain.examp
 
 _Option available since version 1.1.0._
 
+#### Allow also subdomains of the SDIDs
+If enabled, the SDID in the DKIM signature must not be exactly the same as the one specified in the [sign rule](./Sign-rules), but can also be a subdomain.
+
+_Option available since version 1.2.0._
+
 #### Treat wrong SDID as a warning instead of an error
 Normally a SDID different from the one specified in the matched [sign rule](./Sign-rules) results in an invalid DKIM signature. Enable this it should be treated as a warning instead.
 
