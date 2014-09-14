@@ -29,6 +29,17 @@ Besides a bug, it may also be your mail provider, altering the incoming e-mails,
 #### DNSSEC does not work
 Make sure you are using the [libunbound](./DNS#libunbound) resolver. The default [JavaScript DNS library](./DNS#javascript-dns-library) does not support DNSSEC. More info about the DNS options can be found [here](./DNS).
 
+#### The add-on incorrectly says that en e-mail should be signed
+There are two possible causes for this.
+
+###### 1. A [sign rule](./Sign-rules) says the e-mail should be signed.
+
+Search in the "Signers rules" and "Default signers rules" for the responsible rule. If the rule is in "Signers rules" either modify or remove it. If the rule is in "Default signers rules" please report it. Until this is fixed in the default rules you can either create a custom rule overwriting the responsible default one  (example [here](./Sign-rules#disable-should-be-signed-by--error)) or disable the usage of the default rules completely.
+
+######  2. `Use DMARC to heuristically determinate if an e-mail should be signed` is enbaled
+
+As this is only a heuristic it can produce false result. If you encounter such a false result create a custom [sign rule](./Sign-rules) for the problematic domain explicitly saying e-mails from the domain do not have to be necessarily signed (example [here](./Sign-rules#disable-should-be-signed-by--error)).
+
 # Contribute
 The easiest way to contribute is to report every error you encounter.
 Ideas for future enhancements are also welcomed.
