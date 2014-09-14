@@ -49,12 +49,12 @@ The default priorities are:
 
 Normally a warning is shown if the from address is not in the SDID of the signature. You can disable this for specific addressees by adding a rule.
 
-For example, for an email from *amo-editors@mozilla.org* signed by *email-od.com*, add the following rule:
-* Domain: "mozilla.org"
-* List-Id: ""
-* From: "amo-editors@mozilla.org"
-* SDID: "email-od.com"
-* Rule type: "Must be signed (1)" or "Can be signed (2)"
+For example, for an email from `from@subdomain.example.com` signed by `signer.com`, add the following rule:
+* Domain: `example.com`
+* List-Id: leave it empty
+* From: `*` for the complete domain, `*@subdomain.example.com` for the subdomain, `from@subdomain.example.com` for the From address only
+* SDID: `signer.com`
+* Rule type: `Must be signed (1)` or `Can be signed (2)`
 * Priority: Will be automatically selected based on the Rule type. Normally there should be no need to change this. But if for some reason you need to, you can manually set the priority or change it after you have added the rule.
 * Enabled: true
 
@@ -62,11 +62,26 @@ For example, for an email from *amo-editors@mozilla.org* signed by *email-od.com
 
 Mailing list often change the subject or are adding a footer to the message body, and thus breaking the DKIM signature. If you don't want to hide invalid signatures completely, you can add a rule to hide invalid signatures only then received through a specific mailing list.
 
-For example, for a mailing list with the List-Id header "*List-Id: a mailing list &lt;list.example.com&gt;*", add the following rule:
-* Domain: ""
-* List-Id: "list.example.com"
-* From: "*"
-* SDID: ""
-* Rule type: "Ignore invalid signature (3)"
+For example, for a mailing list with the List-Id header `List-Id: a mailing list <list.example.com>`, add the following rule:
+* Domain: leave it empty
+* List-Id: `list.example.com`
+* From: `*`
+* SDID: leave it empty
+* Rule type: `Ignore invalid signature (3)`
 * Priority: Will be automatically selected. Normally there should be no need to change this. But if for some reason you need to, you can change the priority after you have added the rule.
 * Enabled: true
+
+## Disable "Should be signed by ..." error
+
+If you want to use the option `Use DMARC to heuristically determinate if an e-mail should be signed` but it produces a false result of "Should be signed by ..." for a specific domain you can use the sign rules to add an explicit exception for this domain.
+
+For example, for an email from `from@subdomain.example.com` add the following rule:
+* Domain: `example.com`
+* List-Id: leave it empty
+* From: `*` for the complete domain, `*@subdomain.example.com` for the subdomain, `from@subdomain.example.com` for the From address only
+* SDID: leave it empty
+* Rule type: `Can be signed (2)`
+* Priority: Will be automatically selected based on the Rule type. Normally there should be no need to change this. But if for some reason you need to, you can manually set the priority or change it after you have added the rule.
+* Enabled: true
+
+If you want to add the exception only for the From address you can also do it by clicking "Add must be signed exception" in the "Other Actions" drop-down menu in the e-mail header.
