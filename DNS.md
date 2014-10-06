@@ -31,7 +31,7 @@ libunbound supports DNSSEC. The used trust anchor can be set by the `extensions.
 ### Advanced options
 With the string preference `extensions.dkim_verifier.dns.libunbound.conf`, you can specify a [unbound.conf](http://unbound.net/documentation/unbound.conf.html) file to be loaded through `ub_ctx_config`.
 
-With the integer preference `extensions.dkim_verifier.dns.ub_ctx_debuglevel`, you can specify a debug level to be set through `ub_ctx_debuglevel`.
+With the integer preference `extensions.dkim_verifier.dns.libunbound.debuglevel`, you can specify a debug level to be set through `ub_ctx_debuglevel`.
 
 ### Use the libunbound library in DNSSEC Validator (only Windows)
 Under Windows, the [DNSSEC Validator add-on](https://addons.mozilla.org/thunderbird/addon/dnssec-validator/) includes the libunbound library since version 2.0.1.
