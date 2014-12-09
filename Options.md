@@ -81,7 +81,17 @@ Normally an e-mail signed by a domain which is only testing DKIM is treated as n
 ### Treat ill-formed AUID tag as
 Specify how an ill-formed AUID tag should be treated. According to the [RFC 6376](http://tools.ietf.org/html/rfc6376) this is an error. The default is `warning` because this is only a violation with small effect and some legitimate DKIM signature are violating this.
 
+### Treat ill-formed selector tag as
+Specify how an ill-formed but still usable selector tag should be treated. According to the [RFC 6376](http://tools.ietf.org/html/rfc6376) this is an error. The default is `warning` because this is only a violation with small effect and some legitimate DKIM signature are violating this.
+
+_Option available since version 1.3.0._
+
 ### Treat DKIM key not signed by DNSSEC as
 Specify how an DKIM key not not signed by [DNSSEC](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions) should be treated. This only works if the selected DNS resolver supports [DNSSEC](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions).
 
 If the DKIM keys are stored they can be set to secure manually in the options or by selecting `Mark DKIM key as secure` in the `Other Actions` drop-down menu in the e-mail header.
+
+### Read Authentication-Results header
+If enabled the add-on first tries to read the DKIM, [SPF](https://en.wikipedia.org/wiki/Sender_Policy_Framework) and [DMARC](https://en.wikipedia.org/wiki/DMARC) results from the [Authentication-Results header](https://en.wikipedia.org/wiki/Email_authentication#Authentication-Results) instead of verifying the DKIM signature.
+
+_Option available since version 1.3.0._
