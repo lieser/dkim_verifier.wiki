@@ -40,10 +40,14 @@ Search in the "Signers rules" and "Default signers rules" for the responsible ru
 
 As this is only a heuristic it can produce false result. If you encounter such a false result create a custom [sign rule](./Sign-rules) for the problematic domain explicitly saying e-mails from the domain do not have to be necessarily signed (example [here](./Sign-rules#disable-should-be-signed-by--error)).
 
+#### [Linux] Verification fails with `No key found in DNS server`
+In some cases there is a problem with the local DNS forwarder "dnsmasq" returning no result even if the key exists.
+Disable the loading of DNS servers from the OS configuration to use a different DNS server. More info about the DNS options can be found [here](./DNS).
+
 # Contribute
 The easiest way to contribute is to report every error you encounter.
 Ideas for future enhancements are also welcomed.
 
 In case you are interested in providing a new translation (or improving an existing one), you can do this by either creating a pull request on github or via BabelZilla (http://www.babelzilla.org/forum/index.php?showtopic=7543).
 
-Also feel free to fix bugs or add futures yourself by creating a pull request. This wiki is also open to be edited by everyone.
+Also feel free to fix bugs or add futures yourself by creating a pull request. For bigger changes best contact me first. This wiki is also open to be edited by everyone.
