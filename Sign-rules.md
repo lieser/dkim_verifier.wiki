@@ -68,7 +68,7 @@ For example, for a mailing list with the List-Id header `List-Id: a mailing list
 * From: `*`
 * SDID: leave it empty
 * Rule type: `Ignore invalid signature (3)`
-* Priority: Will be automatically selected. Normally there should be no need to change this. But if for some reason you need to, you can change the priority after you have added the rule.
+* Priority: Will be automatically selected based on the Rule type. Normally there should be no need to change this. But if for some reason you need to, you can manually set the priority or change it after you have added the rule.
 * Enabled: true
 
 ## Disable "Should be signed by ..." error
