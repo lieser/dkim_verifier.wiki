@@ -41,6 +41,10 @@ To use the included library, download the add-on from the [AMO website](https://
 
 **Version 2.1.0 and 2.1.1**: `extensions/dnssec@nic.cz/plugins/DANEcore-windows-x86.dll` or `extensions/dnssec@nic.cz/plugins/DNSSECcore-windows-x86.dll`
 
+**Version 2.1.2**: `extensions/dnssec@nic.cz/plugins/libDANEcore-windows-x86.dll` or `extensions/dnssec@nic.cz/plugins/libDNSSECcore-windows-x86.dll`
+
+**Version 2.2.0 and 2.2.0.1**: This version does not support Thunderbird. Because of this installing does not work. Install one of the older versions.
+
 Note that the DNSSEC Validator add-on must only be installed, not enabled for this to work.
 
 ### libunbound library under Linux
