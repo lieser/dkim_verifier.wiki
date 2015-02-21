@@ -50,4 +50,7 @@ Ideas for future enhancements are also welcomed.
 
 In case you are interested in providing a new translation (or improving an existing one), you can do this by either creating a pull request on github or via BabelZilla (http://www.babelzilla.org/forum/index.php?showtopic=7543).
 
-Also feel free to fix bugs or add futures yourself by creating a pull request. For bigger changes best contact me first. This wiki is also open to be edited by everyone.
+Also feel free to fix bugs or add futures yourself by creating a pull request. For bigger changes best contact me first.
+
+You can also donate via PayPal:
+[![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=47YDAA5UWSJS2)
