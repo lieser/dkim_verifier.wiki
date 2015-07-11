@@ -23,8 +23,13 @@ The add-on probably fails to connect to the first DNS server. Disable the loadin
 #### DKIM and mailing list
 Most mailing list are breaking DKIM signatures by editing the subject or adding a footer. You can hide the DKIM header for this e-mails by adding a sign rule (more about it [here](./Sign-rules#hide-invalid-signatures-from-e-mails-received-through-a-mailing-list)).
 
-#### All or almost all e-mails with DKIM signature show _wrong body hash_
-Besides a bug, it may also be your mail provider, altering the incoming e-mails, for example by changing the encoding of the e-mail. Currently, the only known mail provider to do so is Verizon (USA). If you are not certain that the problem is caused by the mail provider, please report the issue and send some of the invalid e-mails as saved .eml files to dkim.verifier.addon@gmail.com, so I can try to find out that the problem is. If you don't have such an e-mail without personal information that you don't want me to see, I could also first send you a signed e-mail.
+#### All or almost all e-mails with DKIM signature are failing with the same error
+Besides a bug, it may also be your mail provider, altering the incoming e-mails, for example by changing the encoding of the e-mail.
+Known mail provider/server to do so:
+ - Verizon (USA)
+ - Outlook.com / Microsoft SMTP Server
+
+If you are not certain that the problem is caused by the mail provider, please report the issue and send some of the invalid e-mails as saved .eml files to dkim.verifier.addon@gmail.com, so I can try to find out that the problem is. If you don't have such an e-mail without personal information that you don't want me to see, I could also first send you a signed e-mail.
 
 #### DNSSEC does not work
 Make sure you are using the [libunbound](./DNS#libunbound) resolver. The default [JavaScript DNS library](./DNS#javascript-dns-library) does not support DNSSEC. More info about the DNS options can be found [here](./DNS).
