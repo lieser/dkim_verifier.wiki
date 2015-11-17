@@ -51,7 +51,7 @@ Disable the loading of DNS servers from the OS configuration to use a different 
 
 # Contribute
 The easiest way to contribute is to report every error you encounter.
-Ideas for future enhancements are also welcomed.
+Ideas for future enhancements are also welcome.
 
 In case you are interested in providing a new translation (or improving an existing one), you can do this by either creating a pull request on github or via BabelZilla (http://www.babelzilla.org/forum/index.php?showtopic=7543).
 
