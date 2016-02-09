@@ -8,18 +8,18 @@ To ease the checking of if and by who an e-mail is signed, the add-on supports t
 
 A description of all the available add-on options can be found at https://github.com/lieser/dkim_verifier/wiki/Options.
 
-# Download
+# Download links
 The add-on can be downloaded from https://addons.mozilla.org/addon/dkim-verifier/ or https://github.com/lieser/dkim_verifier/releases.
 The source code is available at https://github.com/lieser/dkim_verifier
 
-## Support and Bug reports
+# Support and Bug reports
 Support is given at https://github.com/lieser/dkim_verifier/issues, http://forums.mozillazine.org/viewtopic.php?f=48&t=2704121 or by e-mail to dkim.verifier.addon@gmail.com (in English or German).
 
 The preferred way to report bugs is by creating an issue at https://github.com/lieser/dkim_verifier/issues.
 
 If debug information is needed, enabling of debugging in the advanced options is sufficient in most cases. Details about the available debug options can be found [here](./Debug).
 
-# FAQ
+# Frequently Asked Questions
 #### The first verification after Thunderbird start takes more than 10 sec
 The add-on probably fails to connect to the first DNS server. Disable the loading of DNS servers from the OS configuration (this are tried first) and only include in the "DNS name server" field working DNS servers. More info about the DNS options can be found [here](./DNS).
 
