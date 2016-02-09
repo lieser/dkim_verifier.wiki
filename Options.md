@@ -1,4 +1,4 @@
-A description of the available DKIM Verifier options.
+A description of the available DKIM Verifier options. A description of the account specific Options can be found [here](./Account-Options).
 
 # General
 
@@ -19,6 +19,13 @@ The keys are stored in the dkimKey.sqlite SQLite database in the profile directo
 If enabled the results of the verification is saved.
 
 The saved result of the currently viewed e-mail can be updated by selecting `Reverify DKIM signature` in the `Other Actions` drop-down menu in the e-mail header.
+
+### Read Authentication-Results header
+If enabled the add-on first tries to read the DKIM, [SPF](https://en.wikipedia.org/wiki/Sender_Policy_Framework) and [DMARC](https://en.wikipedia.org/wiki/DMARC) results from the [Authentication-Results header](https://en.wikipedia.org/wiki/Email_authentication#Authentication-Results) instead of verifying the DKIM signature.
+
+In the account specific options, this behavior can be [changed for each account](./Account-Options#read-authentication-results-header). It is also possible to [only trust specific servers](./Account-Options#trusted-authentication-servers).
+
+_Option available since version 1.3.0 (prior to 1.4.0 in Advanced)._
 
 ## DNS tab
 Information about the DNS options can be found [here](./DNS)
@@ -90,8 +97,3 @@ _Option available since version 1.3.0._
 Specify how an DKIM key not not signed by [DNSSEC](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions) should be treated. This only works if the selected DNS resolver supports [DNSSEC](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions).
 
 If the DKIM keys are stored they can be set to secure manually in the options or by selecting `Mark DKIM key as secure` in the `Other Actions` drop-down menu in the e-mail header.
-
-### Read Authentication-Results header
-If enabled the add-on first tries to read the DKIM, [SPF](https://en.wikipedia.org/wiki/Sender_Policy_Framework) and [DMARC](https://en.wikipedia.org/wiki/DMARC) results from the [Authentication-Results header](https://en.wikipedia.org/wiki/Email_authentication#Authentication-Results) instead of verifying the DKIM signature.
-
-_Option available since version 1.3.0._
