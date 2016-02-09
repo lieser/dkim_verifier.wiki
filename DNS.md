@@ -24,9 +24,9 @@ If set to true, all DNS servers are set to alive again after a *no DNS Server al
 
 # libunbound
 
-For this resolver to work, you need the [libunbound](http://unbound.net/documentation/libunbound.html) library, and set the correct path to it. Note that at the moment, the preferences are only loaded at the first resolve by libunbound. So in most cases, changing of the DNS preferences requires a restart of Thunderbird.
+For this resolver to work, you need the [libunbound](http://unbound.net/documentation/libunbound.html) library, and set the correct path to it. Se bellow for a few sample configurations for different operation systems.
 
-libunbound supports DNSSEC. The used trust anchor can be set by the `extensions.dkim_verifier.dns.dnssec.trustAnchor` preference. Under the advanced options, you can specify how a DKIM key that was not signed by DNSSEC should be treated. You can also mark stored DKIM keys subsequently as being secure.
+libunbound supports DNSSEC. Under the advanced options, you can specify how a DKIM key that was not signed by DNSSEC should be treated. You can also mark stored DKIM keys subsequently as being secure.
 
 ### [Windows] Use the libunbound library in the DNSSEC Validator
 Under Windows, the [DNSSEC Validator add-on](https://addons.mozilla.org/thunderbird/addon/dnssec-validator/) includes the libunbound library since version 2.0.1.
@@ -61,6 +61,11 @@ _Tested under Ubuntu._
 7. Restart Thunderbird
 
 ### Advanced options
-With the string preference `extensions.dkim_verifier.dns.libunbound.conf`, you can specify a [unbound.conf](http://unbound.net/documentation/unbound.conf.html) file to be loaded through `ub_ctx_config`.
+##### `extensions.dkim_verifier.dns.dnssec.trustAnchor` (String)
+Trust anchor to use for DNSSEC.
 
-With the integer preference `extensions.dkim_verifier.dns.libunbound.debuglevel`, you can specify a debug level to be set through `ub_ctx_debuglevel`.
+##### `extensions.dkim_verifier.dns.libunbound.conf` (String)
+Path to a [unbound.conf](http://unbound.net/documentation/unbound.conf.html) file to be loaded through `ub_ctx_config`.
+
+##### `extensions.dkim_verifier.dns.libunbound.debuglevel` (Integer)
+A debug level to be set through `ub_ctx_debuglevel`.
