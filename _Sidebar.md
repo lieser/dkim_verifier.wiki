@@ -1,4 +1,4 @@
 #[Home](./)
-###[FAQ](./wiki#faq)
+###[FAQ](./#faq)
 ###[Download](./wiki#download)
 #[Options](./Options)
