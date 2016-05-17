@@ -1,5 +1,10 @@
 A description of the available account specific DKIM Verifier options. For the other Options see [here](./Options).
 
+### Verify DKIM signatures
+Can be used to overwrite the default value of the [Verify DKIM signatures](./Options#verify-dkim-signatures) option for this account.
+
+_Option available since version 1.5.0._
+
 ### Read Authentication-Results header
 Can be used to overwrite the default value of the [Read Authentication-Results header](./Options#read-authentication-results-header) option for this account.
 
