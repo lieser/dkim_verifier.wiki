@@ -1,14 +1,16 @@
-At the moment you can chose between two resolvers, the [JavaScript DNS library ](./DNS#javascript-dns-library) and [libunbound](./DNS#libunbound).
+At the moment one can chose between two resolvers, the [JavaScript DNS library ](./DNS#javascript-dns-library) and [libunbound](./DNS#libunbound).
 
-If you have `Get DNS servers from OS configuration` enabled, the resolvers will first try to use the DNS servers configured in the OS. If this does not work, the configured `DNS name servers` in the add-on options are used as fallback.
+If the `Get DNS servers from OS configuration` option is enabled, the resolvers will first try to use the DNS servers configured in the OS. If this does not work, the configured `DNS name servers` in the add-on options are used as fallback.
 
-You can configure more than one DNS server by separating them with a ";".
+More than one DNS server can be specified by separating them with a ";".
 
 # JavaScript DNS library
 
 Note that this resolver can only connect via TCP to the DNS servers, not UDP. So if you use this resolver, make sure your configured DNS servers accept queries over TCP. DNS servers who accept TCP connections are for example the [Google Public DNS servers](https://developers.google.com/speed/public-dns/) `8.8.8.8` and `8.8.4.4`.
 
 The resolver will wait the time specified in `DNS connect timeout` to try to connect to the DNS server. If establishing the connection fails, the DNS server is marked as being down, and the next DNS Server is tried. At the start of Thunderbird, or the changing of the DNS servers in the option, all DNS servers are marked as alive.
+
+A SOCKS v5 or SOCKS v5 Proxy can be configured to be used for the connection to the DNS servers. The Proxy is only used for the JavaScript DNS library and not for the libunbound resolver.
 
 **This resolver does not support DNSSEC.** Use the [libunbound](./DNS#libunbound) resolver instead.
 
