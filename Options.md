@@ -4,6 +4,13 @@ A description of the available DKIM Verifier options. A description of the accou
 
 ## General tab
 
+### Verify DKIM signatures
+If enabled the add-on verifies the DKIM signatures. This option does not affect the reading of the Authentication-Results header.
+
+In the account specific options, this behavior can be [changed for each account](./Account-Options#verify-dkim-signatures).
+
+_Option available since version 1.5.0._
+
 ### Caching of the DKIM keys
 Set whether DKIM keys should be cached.
 Available options:
