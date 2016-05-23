@@ -40,7 +40,7 @@ Information about the DNS options can be found [here](./DNS)
 ## Policy tab
 
 ### Check if e-mail should be signed
-Enable this if the add-on should try to determinate based on [sign rules](./Sign-rules) whether an e-mail should be signed.
+Enable this if the add-on should try to determine based on [sign rules](./Sign-rules) whether an e-mail should be signed.
 
 #### Use default rules
 If enabled the default [sign rules](./Sign-rules) are used in addition to the ones created by the user.
@@ -71,8 +71,8 @@ _Option available since version 1.2.0._
 #### Treat wrong SDID as a warning instead of an error
 Normally a SDID different from the one specified in the matched [sign rule](./Sign-rules) results in an invalid DKIM signature. Enable this it should be treated as a warning instead.
 
-#### Use DMARC to heuristically determinate if an e-mail should be signed
-If this is enabled and no matching [sign rule](./Sign-rules) was found for an e-mail, the add-on tries to determinate if the e-mail should be signed based on [DMARC](https://en.wikipedia.org/wiki/DMARC). As this uses [DMARC](https://en.wikipedia.org/wiki/DMARC) in a non standard conform way the result may not always be right.
+#### Use DMARC to heuristically determine if an e-mail should be signed
+If this is enabled and no matching [sign rule](./Sign-rules) was found for an e-mail, the add-on tries to determine if the e-mail should be signed based on [DMARC](https://en.wikipedia.org/wiki/DMARC). As this uses [DMARC](https://en.wikipedia.org/wiki/DMARC) in a non standard conform way the result may not always be right.
 
 It works in the following way:
 If a valid [DMARC](https://en.wikipedia.org/wiki/DMARC) entry is found for the domain or base domain of the From address of the e-mail the e-mail is marked as should be signed. `extensions.dkim_verifier.policy.DMARC.shouldBeSigned.neededPolicy` can be set to `none`, `quarantine` or `reject`. If set to `quarantine` the e-mail is only marked as should be signed if the domain specifies in [DMARC](https://en.wikipedia.org/wiki/DMARC) that invalid e-mails should be flaged as suspicious or be rejected, with `reject` only if they should be rejected. With the default `none` the e-mail is always marked as should be signed if a [DMARC](https://en.wikipedia.org/wiki/DMARC) entry was found.
