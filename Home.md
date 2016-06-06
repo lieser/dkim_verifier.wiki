@@ -30,7 +30,7 @@ Most mailing list are breaking DKIM signatures by editing the subject or adding 
 Besides a bug, it may also be your mail provider, altering the incoming e-mails, for example by changing the encoding of the e-mail.
 Known mail provider/server to do so:
  - Verizon (USA)
- - Outlook.com / Hotmail / Microsoft SMTP Server
+ - Outlook.com / Hotmail / Office365 / Microsoft SMTP Server
  - Sendmail (for `text/plain` if specified by the F=9 delivery agent flag, see `5.4.  M -- Define Mailer` in the Sendmail [Installation and Operation Guide](https://www.sendmail.com/pdfs/open_source/installation_and_op_guide.pdf))
 
 In case the receiving server is altering incoming e-mails, [enabling the reading of the Authentication-Results header](https://github.com/lieser/dkim_verifier/wiki/Options#read-authentication-results-header) instead of a client side verification may be an option for you.
