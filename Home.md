@@ -13,7 +13,7 @@ The add-on can be downloaded from https://addons.mozilla.org/addon/dkim-verifier
 The source code is available at https://github.com/lieser/dkim_verifier
 
 # Support and Bug reports
-Support is given at https://github.com/lieser/dkim_verifier/issues, http://forums.mozillazine.org/viewtopic.php?f=48&t=2704121 or by e-mail to dkim.verifier.addon@gmail.com (in English or German).
+Support is given at https://github.com/lieser/dkim_verifier/issues, http://forums.mozillazine.org/viewtopic.php?f=48&t=2704121 or by e-mail to lieser+dkim@posteo.net (in English or German).
 
 The preferred way to report bugs is by creating an issue at https://github.com/lieser/dkim_verifier/issues.
 
