@@ -31,3 +31,5 @@ Shows the favicon of the signing domain before the From address. Note that this 
 ![DKIM favicon](images/header_favicon.png)
 
 ![DKIM favicon tooltip](images/header_faviconTooltip.png)
+
+*Option available since version 1.6.0*
