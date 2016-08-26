@@ -1,10 +1,10 @@
-#### The first verification after Thunderbird start takes more than 10 sec
+### The first verification after Thunderbird start takes more than 10 sec
 The add-on probably fails to connect to the first DNS server. Disable the loading of DNS servers from the OS configuration (this are tried first) and only include in the "DNS name server" field working DNS servers. More info about the DNS options can be found [here](./DNS).
 
-#### DKIM and mailing list
+### DKIM and mailing list
 Most mailing list are breaking DKIM signatures by editing the subject or adding a footer. You can hide the DKIM header for this e-mails by adding a sign rule (more about it [here](./Sign-rules#hide-invalid-signatures-from-e-mails-received-through-a-mailing-list)).
 
-#### All or almost all e-mails with DKIM signature are failing with the same error
+### All or almost all e-mails with DKIM signature are failing with the same error
 Besides a bug, it may also be your mail provider, altering the incoming e-mails, for example by changing the encoding of the e-mail.
 Known mail provider/server to do so:
  - Verizon (USA)
@@ -15,10 +15,10 @@ In case the receiving server is altering incoming e-mails, [enabling the reading
 
 If you are not certain that the problem is caused by the mail provider, please report the issue and send some of the invalid e-mails as saved .eml files to dkim.verifier.addon@gmail.com, so I can try to find out that the problem is. If you don't have such an e-mail without personal information that you don't want me to see, I could also first send you a signed e-mail.
 
-#### DNSSEC does not work
+### DNSSEC does not work
 Make sure you are using the [libunbound](./DNS#libunbound) resolver. The default [JavaScript DNS library](./DNS#javascript-dns-library) does not support DNSSEC. More info about the DNS options can be found [here](./DNS).
 
-#### The add-on incorrectly says that en e-mail should be signed
+### The add-on incorrectly says that en e-mail should be signed
 There are two possible causes for this.
 
 ###### 1. A [sign rule](./Sign-rules) says the e-mail should be signed.
@@ -29,6 +29,6 @@ Search in the "Signers rules" and "Default signers rules" for the responsible ru
 
 As this is only a heuristic it can produce false result. If you encounter such a false result create a custom [sign rule](./Sign-rules) for the problematic domain explicitly saying e-mails from the domain do not have to be necessarily signed (example [here](./Sign-rules#disable-should-be-signed-by--error)).
 
-#### [Linux] Verification fails with `No key found in DNS server`
+### [Linux] Verification fails with `No key found in DNS server`
 In some cases there is a problem with the local DNS forwarder "dnsmasq" returning no result even if the key exists.
 Disable the loading of DNS servers from the OS configuration to use a different DNS server. More info about the DNS options can be found [here](./DNS).
