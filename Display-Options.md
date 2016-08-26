@@ -20,7 +20,7 @@ Text version (shows the same as the DKIM header):
 
 ![Text version of DKIM status bar](images/statusbar_text.png)
 
-Icon version (Icon changes color according to the DKIm result, and has a tooltip with the detailed DKIM result):
+Icon version (Icon changes color according to the DKIM result, and has a tooltip with the detailed DKIM result):
 
 ![Icon version of DKIM status bar](images/statusbar_icon.png)
 
