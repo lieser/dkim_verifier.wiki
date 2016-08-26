@@ -1,0 +1,33 @@
+### Enable highlighting of From header
+Highlights and/or colors the From address depending on the DKIM result.
+
+To choose a color, either use the color picker or directly enter the [HTML color name](http://www.w3schools.com/colors/colors_names.asp) or value.
+There exist two special color names: `windowtext` for the default text color, and `transparent` to disable the highlighting by making it transparent.
+
+![highlighting of From header](images/header_highlighting.png)
+
+### Show DKIM header
+Chose when the DKIM header row should be shown.
+
+### Show DKIM status bar
+Chose when a status bar with the DKIM result should be shown.
+
+Text version:
+
+![Text version of DKIM status bar](images/statusbar_text.png)
+
+Icon version (Icon has a tooltip with the detailed DKIM result):
+
+![Icon version of DKIM status bar](images/statusbar_icon.png)
+
+### Show DKIM tooltip for From header
+Chose when the From header should have a tooltip with the detailed DKIM result.
+
+![DKIM tooltip for From header](images/header_fromTooltip.png)
+
+### Show the favicon of known signing domains before the From address
+Shows the favicon of the signing domain before the From address. Note that this only works with some domains, for which the add-on knows that they sign their e-mails with DKIM. The favicon has a tooltip with the detailed DKIM result.
+
+![DKIM favicon](images/header_favicon.png)
+
+![DKIM favicon tooltip](images/header_faviconTooltip.png)
