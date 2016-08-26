@@ -97,14 +97,14 @@ If the DKIM key was successfully validated by DNSSEC, a Lock is shown after the 
 
 ![Image of Lock after the SDID](images/header_dnssecLock.png)
 
-_Option available since version 1.6.0._.
+_Option available since version 1.6.0._
 
 ### Reading the Authentication-Results header replaces the add-ons verification
 If disabled, the result of the Authentication-Results header is shown in addition to the DKIM verification result of the add-on. Note that the reading of the Authentication-Results must be enabled separately.
 
 ![Image of add-ons result and Authentication-Results header shown alongside](images/header_arhNoReplace.png)
 
-_Option available since version 1.6.0._.
+_Option available since version 1.6.0._
 
 ### Treat ill-formed AUID tag as
 Specify how an ill-formed AUID tag should be treated. According to the [RFC 6376](http://tools.ietf.org/html/rfc6376) this is an error. The default is `warning` because this is only a violation with small effect and some legitimate DKIM signature are violating this.
