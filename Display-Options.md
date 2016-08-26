@@ -9,6 +9,10 @@ There exist two special color names: `windowtext` for the default text color, an
 ### Show DKIM header
 Chose when the DKIM header row should be shown.
 
+If the DKIM signature is correct, but there exist some minor issues, a warning icon is shown in the DKIM header. This warning icon has a tooltip with additional information.
+
+![DKIM header with warnings](images/header_warning.png)
+
 ### Show DKIM status bar
 Chose when a status bar with the DKIM result should be shown.
 
