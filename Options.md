@@ -37,7 +37,7 @@ In the account specific options, this behavior can be [changed for each account]
 _Option available since version 1.3.0 (prior to 1.4.0 in Advanced)._
 
 ## DNS tab
-Information about the DNS options can be found [here](./DNS)
+DNS specific options. More Information can be found in [DNS Options](./DNS).
 
 ## Policy tab
 
@@ -85,7 +85,7 @@ _Option available since version 1.1.0._
 By pressing the `Signers rules` or `Default signers rules` button the user specific and the default [sign rules](./Sign-rules) can be viewed. At the `Signers rules` button the user specific [sign rules](./Sign-rules) can also be added, modified or deleted.
 
 # Display
-With this options it can be specified how the result for the DKIM signature should be shown.
+With this options it can be specified how the result for the DKIM signature should be shown. More Information can be found in [Display Options](./Display-Options).
 
 # Advanced
 ### Enable debugging
