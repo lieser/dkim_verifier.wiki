@@ -2,5 +2,6 @@
 #[FAQ](./FAQ)
 #[Options](./Options)
 ###[DNS Options](./DNS)
+###[Display Options](./DNS)
 ###[Account Options](./Account-Options)
 #[Sign-rules](./Sign-rules)
