@@ -16,7 +16,7 @@ If the DKIM signature is correct, but there exist some minor issues, a warning i
 ### Show DKIM status bar
 Chose when a status bar with the DKIM result should be shown.
 
-Text version (shows the same as the DKIM header):
+Text version:
 
 ![Text version of DKIM status bar](images/statusbar_text.png)
 
