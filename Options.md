@@ -92,6 +92,20 @@ If enabled not only errors but debugging information too is shown in the Error C
 ### Still verify the signature, if a domain is only testing DKIM
 Normally an e-mail signed by a domain which is only testing DKIM is treated as not being signed. Only if this is enabled will the DKIM signature be verified and the result shown. A warning will be added if the domain is testing DKIM.
 
+### Indicate successful DNSSEC validation with a lock after the SDID
+If the DKIM key was successfully validated by DNSSEC, a Lock is shown after the SDID. This only works if the selected DNS resolver supports [DNSSEC](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions).
+
+![Image of Lock after the SDID](images/header_dnssecLock.png)
+
+_Option available since version 1.6.0._.
+
+### Reading the Authentication-Results header replaces the add-ons verification
+If disabled, the result of the Authentication-Results header is shown in addition to the DKIM verification result of the add-on. Note that the reading of the Authentication-Results must be enabled separately.
+
+![Image of add-ons result and Authentication-Results header shown alongside](images/header_arhNoReplace.png)
+
+_Option available since version 1.6.0._.
+
 ### Treat ill-formed AUID tag as
 Specify how an ill-formed AUID tag should be treated. According to the [RFC 6376](http://tools.ietf.org/html/rfc6376) this is an error. The default is `warning` because this is only a violation with small effect and some legitimate DKIM signature are violating this.
 
