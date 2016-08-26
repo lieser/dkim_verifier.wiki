@@ -32,6 +32,8 @@ If enabled the add-on first tries to read the DKIM, [SPF](https://en.wikipedia.o
 
 In the account specific options, this behavior can be [changed for each account](./Account-Options#read-authentication-results-header). It is also possible to [only trust specific servers](./Account-Options#trusted-authentication-servers).
 
+![DKIM header with SPF and DMARC result](images/header_arh.png)
+
 _Option available since version 1.3.0 (prior to 1.4.0 in Advanced)._
 
 ## DNS tab
