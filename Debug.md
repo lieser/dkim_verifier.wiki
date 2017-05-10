@@ -14,6 +14,8 @@ Log level for the *Error Console*. Available log levels are "Fatal", "Error", "W
 
 Default is "Debug".
 
+The *Error Console* can be opened with `Ctr-Shift-J` or `Thunderbird menu -> Tools -> Error Console`
+
 ### extensions.dkim_verifier.logging.dump
 Log level for the native console. Available log levels are "Fatal", "Error", "Warn", "Info", "Config", "Debug", "Trace", "All".
 
