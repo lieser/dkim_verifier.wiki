@@ -1,4 +1,10 @@
-Use the following preferences to control debugging. Note that these may change in the future.
+# View error and debug messages
+All error and debug messages are by default logged to the *JS* category of the *Error Console*. The *Error Console* is accessible in the Thunderbird menu under `Tools > Developer Tools > Error Console` (in older versions under `Tools > Error Console`) or by pressing the keyboard shortcut `Ctrl+Shift+J`.
+
+By default only errors are logged. Debug messages can be enabled in the advanced preferences of the add-on.
+
+# Advanced debug options
+Use the following preferences to control debugging in detail. Note that these may change in the future.
 
 ### extensions.dkim_verifier.debug
 This can also be set through the add-ons option dialog.
@@ -13,8 +19,6 @@ Overall log level is set to "All". Use *extensions.dkim_verifier.logging.console
 Log level for the *Error Console*. Available log levels are "Fatal", "Error", "Warn", "Info", "Config", "Debug", "Trace", "All".
 
 Default is "Debug".
-
-The *Error Console* can be opened with `Ctr-Shift-J` or `Thunderbird menu -> Tools -> Error Console`
 
 ### extensions.dkim_verifier.logging.dump
 Log level for the native console. Available log levels are "Fatal", "Error", "Warn", "Info", "Config", "Debug", "Trace", "All".
