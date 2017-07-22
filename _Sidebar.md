@@ -5,3 +5,4 @@
 ### [Display Options](./Display-Options)
 ### [Account Options](./Account-Options)
 # [Sign-rules](./Sign-rules)
+# [Debugging](./Debug)
