@@ -91,6 +91,11 @@ With this options it can be specified how the result for the DKIM signature shou
 ### Enable debugging
 If enabled not only errors but debugging information too is shown in the Error Console. Details about the available debug options can be found [here](./Debug).
 
+### Show detailed error reasons
+Show more detailed error reasons for why a signature verification failed. This can be very technical, so a deeper knowledge of the DKIM standard is required to understand them.
+
+_Option available since version 1.4.0._
+
 ### Still verify the signature, if a domain is only testing DKIM
 Normally an e-mail signed by a domain which is only testing DKIM is treated as not being signed. Only if this is enabled will the DKIM signature be verified and the result shown. A warning will be added if the domain is testing DKIM.
 
