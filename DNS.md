@@ -64,7 +64,9 @@ _Tested under Ubuntu._
 
 ### Advanced options
 ##### `extensions.dkim_verifier.dns.dnssec.trustAnchor` (String)
-Trust anchor to use for DNSSEC.
+Trust anchor to use for DNSSEC. Multiple trust anchors can be specified by seperating them with `;`.
+
+_Multiple trust anchors supported since version 1.7.0_
 
 ##### `extensions.dkim_verifier.dns.libunbound.conf` (String)
 Path to a [unbound.conf](http://unbound.net/documentation/unbound.conf.html) file to be loaded through `ub_ctx_config`.
