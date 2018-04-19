@@ -113,6 +113,13 @@ If disabled, the result of the Authentication-Results header is shown in additio
 
 _Option available since version 1.6.0._
 
+### Try to read non RFC compliant Authentication-Results header
+If enabled, the following violations of the [RFC 7601](https://tools.ietf.org/html/rfc7601) are ignored while parsing the Authentication-Results header:
+- trailing `;` at the end of the header
+- `/` in the `header.b` (or another) property, even if it is not in a *quoted-string*
+
+_Option available since version 2.0.0._
+
 ### Treat ill-formed AUID tag as
 Specify how an ill-formed AUID tag should be treated. According to the [RFC 6376](http://tools.ietf.org/html/rfc6376) this is an error. The default is `warning` because this is only a violation with small effect and some legitimate DKIM signature are violating this.
 
