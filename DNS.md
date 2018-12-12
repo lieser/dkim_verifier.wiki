@@ -31,18 +31,8 @@ For this resolver to work, you need the [libunbound](http://unbound.net/document
 libunbound supports DNSSEC. Under the advanced options, you can specify how a DKIM key that was not signed by DNSSEC should be treated. You can also mark stored DKIM keys subsequently as being secure.
 
 ### [Windows] Use the libunbound library in the DNSSEC Validator
-Under Windows, the [DNSSEC Validator add-on](https://addons.mozilla.org/firefox/addon/dnssec-validator/) includes the libunbound library since version 2.0.1.
-To use the included library, download the add-on from the [AMO website](https://addons.mozilla.org/firefox/addon/dnssec-validator/versions) or the [add-on homepage](http://www.dnssec-validator.cz/pages/download.html) and install it in Thunderbird. Then enable `Path relative to profile directory` and set the path to libunbound according to the installed version of DNSSEC Validator.
-
-**Version 2.0.1**: `extensions/dnssec@nic.cz/plugins/ub_ds_windows-x86.dll`
-
-**Version 2.1.0 and 2.1.1**: `extensions/dnssec@nic.cz/plugins/DANEcore-windows-x86.dll` or `extensions/dnssec@nic.cz/plugins/DNSSECcore-windows-x86.dll`
-
-**Version 2.1.2**: `extensions/dnssec@nic.cz/plugins/libDANEcore-windows-x86.dll` or `extensions/dnssec@nic.cz/plugins/libDNSSECcore-windows-x86.dll`
-
-**Version 2.2.x**: The dlls from this version will not work.
-
-Note that the DNSSEC Validator add-on must only be installed, not enabled for this to work. If installation in Thunderbird 60 does or later does not work, manually extract the dll from the xpi file (renamed zip archive).
+Under Windows, the [DNSSEC Validator add-on](https://www.dnssec-validator.cz/) includes the libunbound library since version 2.0.1.
+To use the included library, download the [Internet Explorer add-on installer](https://secure.nic.cz/files/dnssec-validator/2.2.0/ie-dnssec-tlsa-validator-2.2.0-windows.exe) from the [add-on homepage](http://www.dnssec-validator.cz/pages/download.html), unpack the file using e.g. [7-zip](https://www.7-zip.org/) and copy included `libDNSSECcore-windows-x86.dll` to Thunderbird's extension directory. Then enable `Path relative to profile directory` and set the path to libunbound to `extensions/libDNSSECcore-windows-x86.dll`. Alternatively save the dll to a location at your discretion and use the absolute path instead.
 
 
 ### [Linux] Install the libunbound library with the package manager
