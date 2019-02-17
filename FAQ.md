@@ -10,7 +10,7 @@ Known mail provider/server to do so:
 
 In case the receiving server is altering incoming e-mails, [enabling the reading of the Authentication-Results header](https://github.com/lieser/dkim_verifier/wiki/Options#read-authentication-results-header) instead of a client side verification may be an option for you.
 
-If you are not certain that the problem is caused by the mail provider, please report the issue and send some of the invalid e-mails as saved .eml files to dkim.verifier.addon@gmail.com, so I can try to find out that the problem is. If you don't have such an e-mail without personal information that you don't want me to see, I could also first send you a signed e-mail.
+If you are not certain that the problem is caused by the mail provider, please report the issue and send some of the invalid e-mails as saved .eml files to lieser+dkim@posteo.net, so I can try to find out that the problem is. If you don't have such an e-mail without personal information that you don't want me to see, I could also first send you a signed e-mail.
 
 ### Does the add-on support multiple DKIM signatures?
 Partially. The add-on does verify all DKIM signatures, but because of space considerations, only shows the result of one of the signatures.
