@@ -23,6 +23,13 @@ The signature to be shown is determined by the following criteria:
 
 3. Whether the From address is in the SDID or the List-ID is in the SDID
 
+### The add-on gives the warning `Selector tag is ill-formed`
+
+The selector (the `s=...` tag in the DKIM signature) probably contains an underscore. This is not allowed by the DKIM specification.
+More information on why is available in the [issue 137](https://github.com/lieser/dkim_verifier/issues/137#issuecomment-455908932).
+
+As this does not have a security impact, the add-on still accepts underscores in selectors, and only gives a waring. The warning can be disabled by the [`Treat ill-formed AUID tag as`](https://github.com/lieser/dkim_verifier/wiki/Options#treat-ill-formed-selector-tag-as) advanced option of the add-on.
+
 # DNS
 
 ### The first verification after Thunderbird start takes more than 10 sec
