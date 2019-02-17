@@ -9,7 +9,7 @@ To ease the checking of if and by who an e-mail is signed, the add-on supports t
 A description of all the available add-on options can be found at https://github.com/lieser/dkim_verifier/wiki/Options.
 
 # Download links
-The add-on can be downloaded from https://addons.mozilla.org/thunderbird/addon/dkim-verifier/ or https://github.com/lieser/dkim_verifier/releases.
+The add-on can be downloaded from https://addons.thunderbird.net/thunderbird/addon/dkim-verifier/ or https://github.com/lieser/dkim_verifier/releases.
 The source code is available at https://github.com/lieser/dkim_verifier
 
 # Support and Bug reports
