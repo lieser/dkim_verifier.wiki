@@ -132,3 +132,10 @@ _Option available since version 1.3.0._
 Specify how an DKIM key not not signed by [DNSSEC](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions) should be treated. This only works if the selected DNS resolver supports [DNSSEC](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions).
 
 If the DKIM keys are stored they can be set to secure manually in the options or by selecting `Mark DKIM key as secure` in the `Other Actions` drop-down menu in the e-mail header.
+
+### Treat rsa-sha1 sign algorithm as
+Specify how the usage of the `rsa-sha1` algorithm for signing is treated. As [SHA-1](https://en.wikipedia.org/wiki/SHA-1) is no longer considered secure, usage of `rsa-sha1` in DKIM was forbidden by the [RFC 8301](https://tools.ietf.org/html/rfc8301).
+
+The default is `warning` only because `rsa-sha1` seems to be still widely used, and **not** because this is not considered a security risk.
+
+_Option available since version 2.1.0._
