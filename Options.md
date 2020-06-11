@@ -139,3 +139,13 @@ Specify how the usage of the `rsa-sha1` algorithm for signing is treated. As [SH
 The default is `warning` only because `rsa-sha1` seems to be still widely used, and **not** because this is not considered a security risk.
 
 _Option available since version 2.1.0._
+
+### Treat weak RSA keys (&lt;2048 bits) as
+
+Specify how the usage of an RSA key with less than 2048 bits for signing is treated. According to [RFC 8301](https://tools.ietf.org/html/rfc8301), keys should be at least 2048 bits.
+
+Keys with less than 1024 bits will always be treated as an error.
+
+The default is `nothing` only because 1024 bit keys seems to be still widely used, and **not** because this key size is still recommended to use.
+
+_Option available since version 2.2.0/3.1.0._
