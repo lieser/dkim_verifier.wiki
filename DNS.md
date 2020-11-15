@@ -30,6 +30,8 @@ For this resolver to work, you need the [libunbound](http://unbound.net/document
 
 libunbound supports DNSSEC. Under the advanced options, you can specify how a DKIM key that was not signed by DNSSEC should be treated. You can also mark stored DKIM keys subsequently as being secure.
 
+Important: libunbound accepts only IP4 or IP6 addresses (without port) for the `DNS name servers`.
+
 ### [Windows] Use the libunbound library in the DNSSEC Validator
 Under Windows, the [DNSSEC Validator add-on](https://www.dnssec-validator.cz/) includes the libunbound library since version 2.0.1.
 To use the included library, download the [Internet Explorer add-on installer](https://secure.nic.cz/files/dnssec-validator/2.2.0/ie-dnssec-tlsa-validator-2.2.0-windows.exe) from the [add-on homepage](http://www.dnssec-validator.cz/pages/download.html), unpack the file using e.g. [7-zip](https://www.7-zip.org/) and copy included `libDNSSECcore-windows-x86.dll` to Thunderbird's extension directory. Then enable `Path relative to profile directory` and set the path to libunbound to `extensions/libDNSSECcore-windows-x86.dll`. Alternatively save the dll to a location at your discretion and use the absolute path instead.
