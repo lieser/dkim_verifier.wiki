@@ -7,6 +7,11 @@ Known mail provider/server to do so:
  - Verizon (USA)
  - Outlook.com / Hotmail / Office365 / Microsoft SMTP Server
  - Sendmail (for `text/plain` if specified by the F=9 delivery agent flag, see `5.4.  M -- Define Mailer` in the Sendmail [Installation and Operation Guide](https://www.sendmail.com/pdfs/open_source/installation_and_op_guide.pdf))
+ - Postfix if a line is to long (see [smtp_line_length_limit](http://www.postfix.org/postconf.5.html#smtp_line_length_limit) option and https://tools.ietf.org/html/rfc5321#section-4.5.3.1.6)
+   - Senders known to sometimes exceed the default limit:
+     - Steam
+   - Mail providers that are known to be affected by this:
+     - Posteo
 
 In case the receiving server is altering incoming e-mails, [enabling the reading of the Authentication-Results header](https://github.com/lieser/dkim_verifier/wiki/Options#read-authentication-results-header) instead of a client side verification may be an option for you.
 
