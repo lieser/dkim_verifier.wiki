@@ -13,17 +13,6 @@ If the DKIM signature is correct, but there exist some minor issues, a warning i
 
 ![DKIM header with warnings](images/header_warning.png)
 
-### Show DKIM status bar
-Chose when a status bar with the DKIM result should be shown.
-
-Text version:
-
-![Text version of DKIM status bar](images/statusbar_text.png)
-
-Icon version (Icon changes color according to the DKIM result, and has a tooltip with the detailed DKIM result):
-
-![Icon version of DKIM status bar](images/statusbar_icon.png)
-
 ### Show DKIM tooltip for From header
 Chose when the From header should have a tooltip with the detailed DKIM result.
 
@@ -37,3 +26,18 @@ Shows the favicon of the signing domain before the From address. Note that this 
 ![DKIM favicon tooltip](images/header_faviconTooltip.png)
 
 _Option available since version 1.6.0._
+
+## Versions before 4.x
+
+The following display option was removed in 4.0.0. Re-adding is tracked in [#237](https://github.com/lieser/dkim_verifier/issues/237).
+
+### Show DKIM status bar
+Chose when a status bar with the DKIM result should be shown.
+
+Text version:
+
+![Text version of DKIM status bar](images/statusbar_text.png)
+
+Icon version (Icon changes color according to the DKIM result, and has a tooltip with the detailed DKIM result):
+
+![Icon version of DKIM status bar](images/statusbar_icon.png)
