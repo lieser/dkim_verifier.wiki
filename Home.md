@@ -25,6 +25,6 @@ Ideas for future enhancements are also welcome.
 
 Another good way is to contribute to be default sign rules and the included favicon list. Note that E-Mail providers will not be added to the favicon list.
 
-In case you are interested in providing a new translation (or improving an existing one), you can do this by either creating a pull request here on GitHub.
+In case you are interested in providing a new translation (or improving an existing one), you can do this by creating a pull request here on GitHub.
 
 Also feel free to fix bugs or add futures yourself by creating a pull request. For bigger changes best contact me first for better coordination.
