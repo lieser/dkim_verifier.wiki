@@ -27,27 +27,38 @@ Timeout for sending and receiving data to the DNS server. To enable it, the pref
 
 # libunbound
 
-For this resolver to work, you need the [libunbound](http://unbound.net/documentation/libunbound.html) library, and set the correct path to it. Se bellow for a few sample configurations for different operation systems.
+For this resolver to work, you need the [libunbound](https://nlnetlabs.nl/documentation/unbound/libunbound/) library, and set the correct path to it. See bellow for a few sample configurations for different operation systems.
 
 libunbound supports DNSSEC. Under the advanced options, you can specify how a DKIM key that was not signed by DNSSEC should be treated. You can also mark stored DKIM keys subsequently as being secure.
 
 Important: libunbound accepts only IP4 or IP6 addresses (without port) for the `DNS name servers`.
 
-### [Windows] Use the libunbound library in the DNSSEC Validator
-Under Windows, the [DNSSEC Validator add-on](https://www.dnssec-validator.cz/) includes the libunbound library since version 2.0.1.
-To use the included library, download the [Internet Explorer add-on installer](https://secure.nic.cz/files/dnssec-validator/2.2.0/ie-dnssec-tlsa-validator-2.2.0-windows.exe) from the [add-on homepage](http://www.dnssec-validator.cz/pages/download.html), unpack the file using e.g. [7-zip](https://www.7-zip.org/) and copy included `libDNSSECcore-windows-x86.dll` to Thunderbird's extension directory. Then enable `Path relative to profile directory` and set the path to libunbound to `extensions/libDNSSECcore-windows-x86.dll`. Alternatively save the dll to a location at your discretion and use the absolute path instead.
+### [Windows] Use a pre-build libunbound library
 
+For Windows, builds of the libunbound library are provided at https://github.com/lieser/libunbound-builds.
+
+1. Download the latest release from <https://github.com/lieser/libunbound-builds/releases>.
+   - Make sure you download the same version (*32-bit*/*64-bit*) as your Thunderbird installations has. If you are unsure which version of Thunderbird you have, check under *Help* > *About Thunderbird*.
+2. Open the zip file and copy the included `libunbound-8.dll` file to the `extensions` folder in your Thunderbird profile.
+   - You can also chose a different location.
+3. Open the DKIM_Verifier's Options > *General* > *DNS*.
+4. Select Resolver `libunbound`.
+5. Set the path to `extensions/libunbound-8.dll`.
+   - Make sure you adapt this and the following step if you have chosen a different location in step 2.
+6. Enable `Path relative to profile directory`.
 
 ### [Linux] Install the libunbound library with the package manager
 1. Install the libunbound2 package.
-2. Disable `Path relative to profile directory`.
-3. Set path to `libunbound.so.2`.
+2. Open the DKIM_Verifier's Options > *General* > *DNS*
+3. Select Resolver `libunbound`
+4. Set path to `libunbound.so.2`.
+5. Disable `Path relative to profile directory`.
 
 _Tested under Ubuntu._
 
 ### [OSX] Install from Source
 1. Download and install libunbound from https://www.unbound.net/download.html
-2. Select the DKIM_Verifier's Preferences > General > DNS
+2. Open the DKIM_Verifier's Options > *General* > *DNS*
 3. Select Resolver `libunbound`
 4. If you have also installed the unbound server daemon and want to use it for caching:
   1. Disable `Get DNS server from OS configuration`
