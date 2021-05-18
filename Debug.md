@@ -27,7 +27,7 @@ To set a hidden option do the following:
 
 The options can be set via Thunderbird's config editor.
 
-Note that besides the account specific options, all do start with `extensions.dkim_verifier.`. The documentation however provides the names like they are needed for newer add-on versions. You therefore need prefix them yourself.
+Note that besides the account specific options, all do start with `extensions.dkim_verifier.`. The documentation however provides the names like they are needed for newer add-on versions. You therefore need to prefix them yourself.
 E.g. instead of `dns.jsdns.autoResetServerAlive`, use `extensions.dkim_verifier.dns.jsdns.autoResetServerAlive`.
 
 # Advanced debug options
