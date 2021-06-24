@@ -3,7 +3,7 @@
 Thunderbird's MailExtension (also called WebExtenssion) only provide a limited API, which is not sufficient for this add-on.
 The add-on therefore needs some privileged code (so called *experiments*) to add the missing functionality.
 
-The current thinks done via the privileged code are:
+The current things done via the privileged code are:
 - extending the header to show the DKIM result
 - DNS queries
 - getting access to the settings from older add-on versions
