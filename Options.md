@@ -20,7 +20,7 @@ Available options:
 
 If storing is enabled the stored keys can be viewed by pressing the `DKIM keys` button. There keys can also be deleted or changed. To update the used DKIM key of the currently viewed e-mail select `Update DKIM key` in the `Other Actions` drop-down menu in the e-mail header (although this should almost never be necessary).
 
-The keys are stored in the dkimKey.sqlite SQLite database in the profile directory.
+_Versions before 4.x stored the keys in the dkimKey.sqlite SQLite database in the profile directory._
 
 ### Save result of the verification
 If enabled the results of the verification is saved.
