@@ -1,6 +1,6 @@
 With the sign rules, you can specify that certain e-mails should always be signed. Besides that, it can be used to [disable the "From is not in Signing Domain" warning](./Sign-rules#disable-from-is-not-in-signing-domain-warning) or to [hide invalid signatures from e-mails received through a mailing list](./Sign-rules#hide-invalid-signatures-from-e-mails-received-through-a-mailing-list).
 
-The Rules are stored in the *dkimPolicy.sqlite* SQLite database in the profile directory.
+_Versions before 4.x stored the rules in the dkimPolicy.sqlite SQLite database in the profile directory._
 
 # Rule format
 
