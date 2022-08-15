@@ -84,6 +84,19 @@ _Option available since version 1.1.0._
 #### "Signers rules" and "Default signers rules" button
 By pressing the `Signers rules` or `Default signers rules` button the user specific and the default [sign rules](./Sign-rules) can be viewed. At the `Signers rules` button the user specific [sign rules](./Sign-rules) can also be added, modified or deleted.
 
+### Warn about unsigned headers that are recommended to be signed
+
+This options warns about headers that are unsigned but are either shown directly,
+affect how the body of the e-mail is shown or affect how Thunderbird behaves.
+
+- `relaxed mode`: Will try to avoid showing warnings and only require the most important headers to be signed.
+- `recommended mode`: Enforce signing of relevant headers without showing to many warnings.
+- `strict mode`: Enforce signing of all relevant headers.
+
+Note that besides the From header the DKIM standard itself does not require any other header to be signed.
+
+_Option available since version 5.1.0._
+
 # Display
 With this options it can be specified how the result for the DKIM signature should be shown. More Information can be found in [Display Options](./Display-Options).
 
