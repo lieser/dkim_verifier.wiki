@@ -18,13 +18,3 @@ Support is given at https://github.com/lieser/dkim_verifier/issues or by e-mail 
 The preferred way to report bugs is by creating an issue at https://github.com/lieser/dkim_verifier/issues.
 
 If debug information is needed, enabling of debugging in the advanced options is sufficient in most cases. Details about the available debug options can be found [here](./Debug).
-
-# How to Contribute
-The easiest way to contribute is to report every error you encounter.
-Ideas for future enhancements are also welcome.
-
-Another good way is to contribute to be default sign rules and the included favicon list. Note that E-Mail providers will not be added to the favicon list.
-
-In case you are interested in providing a new translation (or improving an existing one), you can do this by creating a pull request here on GitHub. More information about localization can be found in the [_locales/Readme.md](https://github.com/lieser/dkim_verifier/blob/master/_locales/Readme.md) file.
-
-Also feel free to fix bugs or add futures yourself by creating a pull request. For bigger changes best contact me first for better coordination.
