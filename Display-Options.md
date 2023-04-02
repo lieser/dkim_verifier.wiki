@@ -1,7 +1,7 @@
 ### Enable highlighting of From header
 Highlights and/or colors the From address depending on the DKIM result.
 
-To choose a color, either use the color picker or directly enter the [HTML color name](http://www.w3schools.com/colors/colors_names.asp) or value.
+To choose a color enter the [HTML color name](http://www.w3schools.com/colors/colors_names.asp) or value.
 There exist two special color names: `windowtext` for the default text color, and `transparent` to disable the highlighting by making it transparent.
 
 ![highlighting of From header](images/header_highlighting.png)
