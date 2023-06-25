@@ -48,11 +48,12 @@ To achieve this the following additional criteria need to be met:
 
 - All e-mails with user generated contend must be easily identified as such,
   so it can not be confused with other official e-mails from the same domain.
-  Note that a distinguishing on the From address is currently not enough,
-  see [#107](https://github.com/lieser/dkim_verifier/issues/107) for more information.
 
-  This means e-mail providers will currently not be added.
+  This means the complete domain of e-mail providers will not be added.
   But e.g. the notifications GitHub is sending are not a problem.
+
+  For domains that are not eligible or there it is not desired to add the favicon for the complete domain,
+  the favicon can be added for specific from addresses or AUIDs.
 
 ## Required information
 
