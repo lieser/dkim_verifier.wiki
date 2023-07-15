@@ -18,14 +18,14 @@ Available options:
 - `Store DKIM keys`
 - `Store DKIM keys and compare them with the current key`
 
-If storing is enabled the stored keys can be viewed by pressing the `DKIM keys` button. There keys can also be deleted or changed. To update the used DKIM key of the currently viewed e-mail select `Update DKIM key` in the `Other Actions` drop-down menu in the e-mail header (although this should almost never be necessary).
+If storing is enabled the stored keys can be viewed by pressing the `DKIM keys` button. There keys can also be deleted or changed. To update the used DKIM key of the currently viewed e-mail select `Update DKIM key` in the `DKIM` drop-down menu in the e-mail header (although this should almost never be necessary).
 
 _Versions before 4.x stored the keys in the dkimKey.sqlite SQLite database in the profile directory._
 
 ### Save result of the verification
 If enabled the results of the verification is saved.
 
-The saved result of the currently viewed e-mail can be updated by selecting `Reverify DKIM signature` in the `Other Actions` drop-down menu in the e-mail header.
+The saved result of the currently viewed e-mail can be updated by selecting `Reverify DKIM signature` in the `DKIM` drop-down menu in the e-mail header.
 
 ### Read Authentication-Results header
 If enabled the add-on first tries to read the DKIM, [SPF](https://en.wikipedia.org/wiki/Sender_Policy_Framework) and [DMARC](https://en.wikipedia.org/wiki/DMARC) results from the [Authentication-Results header](https://en.wikipedia.org/wiki/Email_authentication#Authentication-Results) instead of verifying the DKIM signature.
@@ -144,7 +144,7 @@ _Option available since version 1.3.0._
 ### Treat DKIM key not signed by DNSSEC as
 Specify how an DKIM key not not signed by [DNSSEC](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions) should be treated. This only works if the selected DNS resolver supports [DNSSEC](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions).
 
-If the DKIM keys are stored they can be set to secure manually in the options or by selecting `Mark DKIM key as secure` in the `Other Actions` drop-down menu in the e-mail header.
+If the DKIM keys are stored they can be set to secure manually in the options or by selecting `Mark DKIM key as secure` in the `DKIM` drop-down menu in the e-mail header.
 
 ### Treat rsa-sha1 sign algorithm as
 Specify how the usage of the `rsa-sha1` algorithm for signing is treated. As [SHA-1](https://en.wikipedia.org/wiki/SHA-1) is no longer considered secure, usage of `rsa-sha1` in DKIM was forbidden by the [RFC 8301](https://tools.ietf.org/html/rfc8301).
