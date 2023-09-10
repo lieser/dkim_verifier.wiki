@@ -81,6 +81,7 @@ Current status of the translations:
 | hu (Hungarian)               | inactive since 5.0.0 | -                  |
 | it (Italian)                 | active               | @mlocati           |
 | ja_JP (Japanese)             | active               | @kenichisak        |
+| pl (Polish)                  | active               | @dMbski            |
 | pt_BR (Brazilian Portuguese) | inactive since 5.0.0 | -                  |
 | sv_SE                        | inactive, incomplete | -                  |
 | uk (Ukrainian)               | active               | @lexxai            |
