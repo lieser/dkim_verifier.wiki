@@ -36,7 +36,7 @@ In case the receiving server is altering incoming e-mails, [enabling the reading
 Note for Outlook:
 Unfortunately Outlook writes the Authentication-Results header in an invalid format that the add-on can not read.
 So enabling the reading of the Authentication-Results header does not help for Outlook (more info [here](https://github.com/lieser/dkim_verifier/issues/300#issuecomment-1428735628)).
-If you have also accounts from different providers in Thunderbird that work without a Problem,
+If you have also accounts from different providers in Thunderbird that work without a problem,
 keep in mind that the verification can also be disabled on an per account basis (https://github.com/lieser/dkim_verifier/wiki/Account-Options).
 
 If you are not certain that the problem is caused by the mail provider, please report the issue and send some of the invalid e-mails as saved .eml files to lieser+dkim@posteo.net, so I can try to find out what the problem is. If you don't have such an e-mail without personal information that you don't want me to see, I could also first send you a signed e-mail.
