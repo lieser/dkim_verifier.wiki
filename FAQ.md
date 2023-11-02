@@ -22,8 +22,8 @@ Most mailing list are breaking DKIM signatures by editing the subject or adding 
 ### All or almost all e-mails with DKIM signature are failing with the same error
 Besides a bug, it may also be your mail provider, altering the incoming e-mails, for example by changing the encoding of the e-mail.
 Known mail provider/server to do so:
- - Verizon (USA)
  - Outlook.com / Hotmail / Office365 / Microsoft SMTP Server
+ - Verizon (USA)
  - Sendmail (for `text/plain` if specified by the F=9 delivery agent flag, see `5.4.  M -- Define Mailer` in the Sendmail [Installation and Operation Guide](https://www.sendmail.com/pdfs/open_source/installation_and_op_guide.pdf))
  - Postfix if a line is to long (see [smtp_line_length_limit](http://www.postfix.org/postconf.5.html#smtp_line_length_limit) option and https://tools.ietf.org/html/rfc5321#section-4.5.3.1.6)
    - Senders known to sometimes exceed the default limit:
@@ -33,7 +33,13 @@ Known mail provider/server to do so:
 
 In case the receiving server is altering incoming e-mails, [enabling the reading of the Authentication-Results header](https://github.com/lieser/dkim_verifier/wiki/Options#read-authentication-results-header) instead of a client side verification may be an option for you.
 
-If you are not certain that the problem is caused by the mail provider, please report the issue and send some of the invalid e-mails as saved .eml files to lieser+dkim@posteo.net, so I can try to find out that the problem is. If you don't have such an e-mail without personal information that you don't want me to see, I could also first send you a signed e-mail.
+Note for Outlook:
+Unfortunately Outlook writes the Authentication-Results header in an invalid format that the add-on can not read.
+So enabling the reading of the Authentication-Results header does not help for Outlook (more info [here](https://github.com/lieser/dkim_verifier/issues/300#issuecomment-1428735628)).
+If you have also accounts from different providers in Thunderbird that work without a Problem,
+keep in mind that the verification can also be disabled on an per account basis (https://github.com/lieser/dkim_verifier/wiki/Account-Options).
+
+If you are not certain that the problem is caused by the mail provider, please report the issue and send some of the invalid e-mails as saved .eml files to lieser+dkim@posteo.net, so I can try to find out what the problem is. If you don't have such an e-mail without personal information that you don't want me to see, I could also first send you a signed e-mail.
 
 ### Does the add-on support multiple DKIM signatures?
 Partially. The add-on does verify all DKIM signatures, but because of space considerations, only shows the result of one of the signatures.
