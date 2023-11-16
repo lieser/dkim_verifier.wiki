@@ -2,8 +2,6 @@ A description of the available DKIM Verifier options. A description of the accou
 
 # General
 
-## General tab
-
 ### Verify DKIM signatures
 If enabled the add-on verifies the DKIM signatures. This option does not affect the reading of the Authentication-Results header.
 
@@ -36,10 +34,11 @@ In the account specific options, this behavior can be [changed for each account]
 
 _Option available since version 1.3.0 (prior to 1.4.0 in Advanced)._
 
-## DNS tab
+# DNS
+
 DNS specific options. More Information can be found in [DNS Options](./DNS).
 
-## Policy tab
+# Policy
 
 ### Check if e-mail should be signed
 Enable this if the add-on should try to determine based on [sign rules](./Sign-rules) whether an e-mail should be signed.
@@ -130,6 +129,7 @@ _Option available since version 1.6.0._
 If enabled, the following violations of the [RFC 7601](https://tools.ietf.org/html/rfc7601) are ignored while parsing the Authentication-Results header:
 - trailing `;` at the end of the header
 - `/` in the `header.b` (or another) property, even if it is not in a *quoted-string*
+- `:` in the `header.b` (or another) property, even if it is not in a *quoted-string* (_since version 5.4.0_)
 
 _Option available since version 2.0.0._
 
