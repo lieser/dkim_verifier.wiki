@@ -5,7 +5,7 @@ _Versions before 4.x stored the rules in the dkimPolicy.sqlite SQLite database i
 # Rule format
 
 ### Domain
-Will be matched against the base domain of the From address. For example, the base domain for 'email.example.co.uk' is 'excample.co.uk'.
+Will be matched against the base domain of the From address. For example, the base domain for 'email.example.co.uk' is 'example.co.uk'.
 
 ### List-Id
 Will be matched against the list-id, if the e-mail was received through an e-mail list. Note that only the part between '&lt;' and '&gt;' of the List-Id header is the actual list-id. Only either the domain or the list-id is matched at the same time.
