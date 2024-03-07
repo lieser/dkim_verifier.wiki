@@ -1,6 +1,6 @@
 ### Why does the add-on need full, unrestricted access to Thunderbird?
 
-Thunderbird's MailExtension (also called WebExtenssion) only provide a limited API, which is not sufficient for this add-on.
+Thunderbird's MailExtension (also called WebExtension) only provide a limited API, which is not sufficient for this add-on.
 The add-on therefore needs some privileged code (so called *experiments*) to add the missing functionality.
 
 The current things done via the privileged code are:
@@ -76,7 +76,7 @@ There are two possible causes for this.
 
 Search in the "Signers rules" and "Default signers rules" for the responsible rule. If the rule is in "Signers rules" either modify or remove it. If the rule is in "Default signers rules" please report it. Until this is fixed in the default rules you can either create a custom rule overwriting the responsible default one  (example [here](./Sign-rules#disable-should-be-signed-by--error)) or disable the usage of the default rules completely.
 
-######  2. `Use DMARC to heuristically determinate if an e-mail should be signed` is enbaled
+######  2. `Use DMARC to heuristically determinate if an e-mail should be signed` is enabled
 
 As this is only a heuristic it can produce false result. If you encounter such a false result create a custom [sign rule](./Sign-rules) for the problematic domain explicitly saying e-mails from the domain do not have to be necessarily signed (example [here](./Sign-rules#disable-should-be-signed-by--error)).
 
