@@ -77,7 +77,7 @@ Current status of the translations:
 | de (German)                  | active               | @lieser            |
 | en_US                        | reference            | @lieser            |
 | es_ES (Spanish)              | inactive since 4.1.0 | -                  |
-| fr (French)                  | inactive since 4.1.0 | -                  |
+| fr (French)                  | active               | @AnaelMobilia      |
 | hu (Hungarian)               | inactive since 5.0.0 | -                  |
 | it (Italian)                 | active               | @mlocati           |
 | ja_JP (Japanese)             | active               | @kenichisak        |
