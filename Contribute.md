@@ -85,6 +85,7 @@ Current status of the translations:
 | pt_BR (Brazilian Portuguese) | active               | @D0LLYNH0          |
 | sv_SE                        | inactive, incomplete | -                  |
 | uk (Ukrainian)               | active               | @lexxai            |
+| vi_VN (Vietnamese)           | active               | @vtvinh24          |
 | zh_CN                        | inactive since 4.0.0 | -                  |
 | zh_TW (Traditional Chinese)  | active               | @NightFeather      |
 
