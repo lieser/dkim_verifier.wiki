@@ -39,18 +39,3 @@ so malicious domains can not show the favicon of another domain.
 ![DKIM favicon tooltip](images/header_faviconTooltip.png)
 
 _Option available since version 1.6.0._
-
-## Versions before 4.x
-
-The following display option was removed in 4.0.0. Re-adding is tracked in [#237](https://github.com/lieser/dkim_verifier/issues/237).
-
-### Show DKIM status bar
-Chose when a status bar with the DKIM result should be shown.
-
-Text version:
-
-![Text version of DKIM status bar](images/statusbar_text.png)
-
-Icon version (Icon changes color according to the DKIM result, and has a tooltip with the detailed DKIM result):
-
-![Icon version of DKIM status bar](images/statusbar_icon.png)
