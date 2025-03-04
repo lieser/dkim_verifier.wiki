@@ -4,6 +4,7 @@
 ### [DNS Options](https://github.com/lieser/dkim_verifier/wiki/DNS)
 ### [Display Options](https://github.com/lieser/dkim_verifier/wiki/Display-Options)
 ### [Account Options](https://github.com/lieser/dkim_verifier/wiki/Account-Options)
+### [Managed Options](https://github.com/lieser/dkim_verifier/wiki/Managed-Options)
 # [Sign-rules](https://github.com/lieser/dkim_verifier/wiki/Sign-rules)
 # [Contribute](https://github.com/lieser/dkim_verifier/wiki/Contribute)
 # [Debugging](https://github.com/lieser/dkim_verifier/wiki/Debug)
