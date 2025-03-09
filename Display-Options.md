@@ -3,7 +3,8 @@
 Highlights and/or colors the From address depending on the DKIM result.
 
 To choose a color enter the [HTML color name](http://www.w3schools.com/colors/colors_names.asp) or value.
-There exist two special color names: `windowtext` for the default text color, and `transparent` to disable the highlighting by making it transparent.
+There exist two special color names:
+`windowtext` for the default text color, and `transparent` to disable the highlighting by making it transparent.
 
 ![highlighting of From header](images/header_highlighting.png)
 
@@ -11,7 +12,9 @@ There exist two special color names: `windowtext` for the default text color, an
 
 Chose when the DKIM header row should be shown.
 
-If the DKIM signature is correct, but there exist some minor issues, a warning icon is shown in the DKIM header. This warning icon has a tooltip with additional information.
+If the DKIM signature is correct, but there exist some minor issues,
+a warning icon is shown in the DKIM header.
+This warning icon has a tooltip with additional information.
 
 ![DKIM header with warnings](images/header_warning.png)
 
@@ -29,8 +32,11 @@ The favicon has a tooltip with the detailed DKIM result.
 
 Note that a favicon is only shown if it is available via one of the following ways:
 
-- The domain is together with the favicon in an internal list of the add-on. The process and requirements for adding new domains can be found at https://github.com/lieser/dkim_verifier/wiki/Contribute#sign-rules-and-favicons.
-- [Brand Indicators for Message Identification (BIMI)](https://en.wikipedia.org/wiki/Brand_Indicators_for_Message_Identification) _(since version 5.4.0)_. This requires the following:
+- The domain is together with the favicon in an internal list of the add-on.
+  The process and requirements for adding new domains can be found at https://github.com/lieser/dkim_verifier/wiki/Contribute#sign-rules-and-favicons.
+- [Brand Indicators for Message Identification (BIMI)](https://en.wikipedia.org/wiki/Brand_Indicators_for_Message_Identification)
+  _(since version 5.4.0)_.
+  This requires the following:
   - Reading of the Authentication-Results header is enabled.
   - The used mail server supports BIMI.
   - The signing domain supports BIMI.

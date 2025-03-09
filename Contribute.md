@@ -61,14 +61,16 @@ The following information is needed:
 
 - The From address. If the local part (the one before the `@`) contains personal information you can omit it.
 - The signing domain (SDID).
-- Did you receive other e-mails from the same base domain which there not signed or signed by another SDID? If yes please provide the From address and SDID (if signed) for it too.
+- Did you receive other e-mails from the same base domain which there not signed or signed by another SDID?
+  If yes please provide the From address and SDID (if signed) for it too.
 - Optional for favicon: URL to a usable icon.
 
 # Translations
 
 In case you are interested in providing a new translation or improving an existing one,
 you can do this by creating a pull request here on GitHub.
-More information about localization can be found in the [_locales/Readme.md](https://github.com/lieser/dkim_verifier/blob/master/_locales/Readme.md) file.
+More information about localization can be found in the
+[_locales/Readme.md](https://github.com/lieser/dkim_verifier/blob/master/_locales/Readme.md) file.
 
 Current status of the translations:
 

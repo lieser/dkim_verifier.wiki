@@ -1,16 +1,26 @@
 At the moment one can chose between two resolvers, the [JavaScript DNS library ](./DNS#javascript-dns-library) and [libunbound](./DNS#libunbound).
 
-If the `Get DNS servers from OS configuration` option is enabled, the resolvers will first try to use the DNS servers configured in the OS. If this does not work, the configured `DNS name servers` in the add-on options are used as fallback.
+If the `Get DNS servers from OS configuration` option is enabled,
+the resolvers will first try to use the DNS servers configured in the OS.
+If this does not work, the configured `DNS name servers` in the add-on options are used as fallback.
 
 More than one DNS server can be specified by separating them with a ";".
 
 # JavaScript DNS library
 
-Note that this resolver can only connect via TCP to the DNS servers, not UDP. So if you use this resolver, make sure your configured DNS servers accept queries over TCP. DNS servers who accept TCP connections are for example the [Google Public DNS servers](https://developers.google.com/speed/public-dns/) `8.8.8.8` and `8.8.4.4`.
+Note that this resolver can only connect via TCP to the DNS servers, not UDP.
+So if you use this resolver, make sure your configured DNS servers accept queries over TCP.
+DNS servers who accept TCP connections are for example the
+[Google Public DNS servers](https://developers.google.com/speed/public-dns/) `8.8.8.8` and `8.8.4.4`.
 
-The resolver will wait the time specified in `DNS connection timeout` to try to connect to the DNS server. If establishing the connection fails, the DNS server is marked as being down, and the next DNS Server is tried. At the start of Thunderbird, or the changing of the DNS servers in the option, all DNS servers are marked as alive.
+The resolver will wait the time specified in `DNS connection timeout` to try to connect to the DNS server.
+If establishing the connection fails, the DNS server is marked as being down,
+and the next DNS Server is tried.
+At the start of Thunderbird, or the changing of the DNS servers in the option,
+all DNS servers are marked as alive.
 
-A SOCKS v5 or SOCKS v5 Proxy can be configured to be used for the connection to the DNS servers. The Proxy is only used for the JavaScript DNS library and not for the libunbound resolver.
+A SOCKS v5 or SOCKS v5 Proxy can be configured to be used for the connection to the DNS servers.
+The Proxy is only used for the JavaScript DNS library and not for the libunbound resolver.
 
 **This resolver does not support DNSSEC.** Use the [libunbound](./DNS#libunbound) resolver instead.
 
@@ -24,13 +34,19 @@ If set to true, all DNS servers are set to alive again after a *no DNS Server al
 
 *Removed in 4.0.0. It will now have the same value as `DNS connect timeout`*
 
-Timeout for sending and receiving data to the DNS server. To enable it, the preference must first be created.
+Timeout for sending and receiving data to the DNS server.
+To enable it, the preference must first be created.
 
 # libunbound
 
-For this resolver to work, you need the [libunbound](https://nlnetlabs.nl/documentation/unbound/libunbound/) library, and set the correct path to it. See bellow for a few sample configurations for different operation systems.
+For this resolver to work,
+you need the [libunbound](https://nlnetlabs.nl/documentation/unbound/libunbound/) library,
+and set the correct path to it.
+See bellow for a few sample configurations for different operation systems.
 
-libunbound supports DNSSEC. Under the advanced options, you can specify how a DKIM key that was not signed by DNSSEC should be treated. You can also mark stored DKIM keys subsequently as being secure.
+libunbound supports DNSSEC.
+Under the advanced options, you can specify how a DKIM key that was not signed by DNSSEC should be treated.
+You can also mark stored DKIM keys subsequently as being secure.
 
 Important: libunbound accepts only IP4 or IP6 addresses (without port) for the `DNS name servers`.
 
@@ -39,7 +55,8 @@ Important: libunbound accepts only IP4 or IP6 addresses (without port) for the `
 For Windows, builds of the libunbound library are provided at https://github.com/lieser/libunbound-builds.
 
 1. Download the latest release from <https://github.com/lieser/libunbound-builds/releases>.
-   - Make sure you download the same version (*32-bit*/*64-bit*) as your Thunderbird installations has. If you are unsure which version of Thunderbird you have, check under *Help* > *About Thunderbird*.
+   - Make sure you download the same version (*32-bit*/*64-bit*) as your Thunderbird installations has.
+     If you are unsure which version of Thunderbird you have, check under *Help* > *About Thunderbird*.
 2. Open the zip file and copy the included `libunbound-8.dll` file to the `extensions` folder in your Thunderbird profile.
    - You can also chose a different location.
 3. Open the DKIM_Verifier's Options > *General* > *DNS*.
