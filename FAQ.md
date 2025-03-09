@@ -15,7 +15,7 @@ Note that add-ons published via [addons.thunderbird.net](https://addons.thunderb
 
 Note that extensions in older Thunderbird version there always running as privileged code.
 
-See also https://support.mozilla.org/en-US/kb/permission-request-messages-thunderbird-extensions#w_have-full-unrestricted-access-to-thunderbird-and-your-computer
+See also <https://support.mozilla.org/en-US/kb/permission-request-messages-thunderbird-extensions#w_have-full-unrestricted-access-to-thunderbird-and-your-computer>
 
 ### DKIM and mailing list
 
@@ -32,7 +32,7 @@ Known mail provider/server to do so:
  - Sendmail (for `text/plain` if specified by the F=9 delivery agent flag, see `5.4.  M -- Define Mailer`
    in the Sendmail [Installation and Operation Guide](https://www.sendmail.com/pdfs/open_source/installation_and_op_guide.pdf))
  - Postfix if a line is to long (see [smtp_line_length_limit](http://www.postfix.org/postconf.5.html#smtp_line_length_limit)
-   option and https://tools.ietf.org/html/rfc5321#section-4.5.3.1.6)
+   option and <https://tools.ietf.org/html/rfc5321#section-4.5.3.1.6>)
    - Senders known to sometimes exceed the default limit:
      - Steam
    - Mail providers that are known to be affected by this:
@@ -47,10 +47,10 @@ Unfortunately Outlook writes the Authentication-Results header in an invalid for
 So enabling the reading of the Authentication-Results header does not help for Outlook (more info [here](https://github.com/lieser/dkim_verifier/issues/300#issuecomment-1428735628),
 adding support for it is tracked in [issue #423](https://github.com/lieser/dkim_verifier/issues/423)).
 If you have also accounts from different providers in Thunderbird that work without a problem,
-keep in mind that the verification can also be disabled on an per account basis (https://github.com/lieser/dkim_verifier/wiki/Account-Options).
+keep in mind that the verification can also be disabled on an per account basis (<https://github.com/lieser/dkim_verifier/wiki/Account-Options>).
 
 If you are not certain that the problem is caused by the mail provider,
-please report the issue and send some of the invalid e-mails as saved .eml files to lieser+dkim@posteo.net,
+please report the issue and send some of the invalid e-mails as saved .eml files to <lieser+dkim@posteo.net>,
 so I can try to find out what the problem is.
 If you don't have such an e-mail without personal information that you don't want me to see,
 I could also first send you a signed e-mail.

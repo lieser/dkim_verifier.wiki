@@ -8,7 +8,7 @@ By default only errors are logged. Debug messages can be enabled in the advanced
 
 If you do not see any messages, make sure that `Show Content Messages` is enabled in the gear icon on the top right.
 
-The messages are also shown in the debugging view of the add-on (see also https://extensionworkshop.com/documentation/develop/debugging/).
+The messages are also shown in the debugging view of the add-on (see also <https://extensionworkshop.com/documentation/develop/debugging/>).
 Note however that the log messages of the experiments (e.g. the DNS resolvers) do not show up there.
 They will only show up in the *Error Console* and in the debugger for Thunderbird itself
 (which must also be used to debug the experiments code).
@@ -24,7 +24,7 @@ To set a hidden option do the following:
 
 1. Open the add-ons manager
 2. Click the gear in the top right and select "Debug Add-ons"
-3. Click the "Inspect" button of the DKIM Verifier (a tab should open with something similar as described at https://extensionworkshop.com/documentation/develop/debugging/)
+3. Click the "Inspect" button of the DKIM Verifier (a tab should open with something similar as described at <https://extensionworkshop.com/documentation/develop/debugging/>)
 4. In the top, click on Console
 5. In the console, enter and execute `await (await import("../modules/preferences.mjs.js")).default.setValue("<name>", <value>)`
     - Replace `<name>` and `<value>`

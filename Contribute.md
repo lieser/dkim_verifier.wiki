@@ -100,4 +100,4 @@ The readme of the repository contains some information about the code structure.
 A more detailed development guide is currently unfortunately not available.
 But if you have any questions don't hesitate to ask.
 
-General documentation about developing Thunderbird add-ons can be found in https://developer.thunderbird.net/add-ons/about-add-ons.
+General documentation about developing Thunderbird add-ons can be found in <https://developer.thunderbird.net/add-ons/about-add-ons>.

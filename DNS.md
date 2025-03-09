@@ -52,7 +52,7 @@ Important: libunbound accepts only IP4 or IP6 addresses (without port) for the `
 
 ### [Windows] Use a pre-build libunbound library
 
-For Windows, builds of the libunbound library are provided at https://github.com/lieser/libunbound-builds.
+For Windows, builds of the libunbound library are provided at <https://github.com/lieser/libunbound-builds>.
 
 1. Download the latest release from <https://github.com/lieser/libunbound-builds/releases>.
    - Make sure you download the same version (*32-bit*/*64-bit*) as your Thunderbird installations has.
@@ -77,7 +77,7 @@ _Tested under Ubuntu._
 
 ### [OSX] Install from Source
 
-1. Download and install libunbound from https://www.unbound.net/download.html
+1. Download and install libunbound from <https://www.unbound.net/download.html>
 2. Open the DKIM_Verifier's Options > *General* > *DNS*
 3. Select Resolver `libunbound`
 4. If you have also installed the unbound server daemon and want to use it for caching:

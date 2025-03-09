@@ -16,21 +16,21 @@ To ease the checking of if and by who an e-mail is signed,
 the add-on supports the use of sign rules.
 With sign rules it is possible to specify that e-mails from a certain sender have to be always
 signed by a specific domain (also referred to as SDID).
-More about sign rules at https://github.com/lieser/dkim_verifier/wiki/Sign-rules.
+More about sign rules at <https://github.com/lieser/dkim_verifier/wiki/Sign-rules>.
 
-A description of all the available add-on options can be found at https://github.com/lieser/dkim_verifier/wiki/Options.
+A description of all the available add-on options can be found at <https://github.com/lieser/dkim_verifier/wiki/Options>.
 
 # Download links
 
-The add-on can be downloaded from https://addons.thunderbird.net/thunderbird/addon/dkim-verifier/ or https://github.com/lieser/dkim_verifier/releases.
-The source code is available at https://github.com/lieser/dkim_verifier
+The add-on can be downloaded from <https://addons.thunderbird.net/thunderbird/addon/dkim-verifier/> or <https://github.com/lieser/dkim_verifier/releases>.
+The source code is available at <https://github.com/lieser/dkim_verifier>
 
 # Support and Bug reports
 
-Support is given at https://github.com/lieser/dkim_verifier/issues or by e-mail to lieser+dkim@posteo.net
+Support is given at <https://github.com/lieser/dkim_verifier/issues> or by e-mail to <lieser+dkim@posteo.net>
 (in English or German).
 
-The preferred way to report bugs is by creating an issue at https://github.com/lieser/dkim_verifier/issues.
+The preferred way to report bugs is by creating an issue at <https://github.com/lieser/dkim_verifier/issues>.
 
 If debug information is needed, enabling of debugging in the advanced options is sufficient in most cases.
 Details about the available debug options can be found [here](./Debug).

@@ -33,7 +33,7 @@ The favicon has a tooltip with the detailed DKIM result.
 Note that a favicon is only shown if it is available via one of the following ways:
 
 - The domain is together with the favicon in an internal list of the add-on.
-  The process and requirements for adding new domains can be found at https://github.com/lieser/dkim_verifier/wiki/Contribute#sign-rules-and-favicons.
+  The process and requirements for adding new domains can be found at <https://github.com/lieser/dkim_verifier/wiki/Contribute#sign-rules-and-favicons>.
 - [Brand Indicators for Message Identification (BIMI)](https://en.wikipedia.org/wiki/Brand_Indicators_for_Message_Identification)
   _(since version 5.4.0)_.
   This requires the following:
