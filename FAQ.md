@@ -9,12 +9,14 @@ The current things done via the privileged code are:
 - extending the header to show the DKIM result
 - DNS queries
 - getting access to the settings from older add-on versions
+  - Only in versions of the add-on prior to 6.0.0.
 - storing the DKIM result for a mail
 - calling some Thunderbird internal utility code
 
-Note that add-ons published via [addons.thunderbird.net](https://addons.thunderbird.net/) (ATN) are subject to human review.
+Note that add-ons published via [addons.thunderbird.net](https://addons.thunderbird.net/) (ATN)
+that have unrestricted access are subject to human review.
 
-Note that extensions in older Thunderbird version there always running as privileged code.
+Note that extensions in older Thunderbird versions (before 78) were always running as privileged code.
 
 See also <https://support.mozilla.org/en-US/kb/permission-request-messages-thunderbird-extensions#w_have-full-unrestricted-access-to-thunderbird-and-your-computer>
 
