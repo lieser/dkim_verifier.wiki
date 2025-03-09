@@ -35,7 +35,7 @@ The type of the rule.
 1. E-mail must be signed by the specified SDID.
 2. E-mail doesn't have to be signed. If it is signed, it must be by the specified SDID.
 3. E-mail doesn't have to be signed. If it is signed, it must be by the specified SDID.
-   If the e-mail has an invlaid signature, it is treated as having no signature.
+   If the e-mail has an invalid signature, it is treated as having no signature.
 
 ### Priority
 

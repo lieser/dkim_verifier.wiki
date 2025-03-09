@@ -91,7 +91,7 @@ For Windows, builds of the libunbound library are provided at <https://github.co
 
 ##### `dns.dnssec.trustAnchor` (String)
 
-Trust anchor to use for DNSSEC. Multiple trust anchors can be specified by seperating them with `;`.
+Trust anchor to use for DNSSEC. Multiple trust anchors can be specified by separating them with `;`.
 
 *Multiple trust anchors supported since version 1.7.0.*
 

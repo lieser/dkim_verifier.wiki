@@ -77,7 +77,7 @@ _Option available since version 1.1.0._
 
 ##### Reach of automatically added sign rules
 
-Slecte which addresses the automatically added [sign rule](./Sign-rules) should affect.
+Select which addresses the automatically added [sign rule](./Sign-rules) should affect.
 
 Available options (example for an e-mail from _from<span></span>@subdomain.example.com_):
 
@@ -113,7 +113,7 @@ of the From address of the e-mail the e-mail is marked as should be signed.
 `extensions.dkim_verifier.policy.DMARC.shouldBeSigned.neededPolicy` can be set to `none`, `quarantine`
 or `reject`.
 If set to `quarantine` the e-mail is only marked as should be signed if the domain specifies in [DMARC](https://en.wikipedia.org/wiki/DMARC)
-that invalid e-mails should be flaged as suspicious or be rejected,
+that invalid e-mails should be flagged as suspicious or be rejected,
 with `reject` only if they should be rejected.
 With the default `none` the e-mail is always marked as should be signed if a
 [DMARC](https://en.wikipedia.org/wiki/DMARC) entry was found.
