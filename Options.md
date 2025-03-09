@@ -46,6 +46,15 @@ It is also possible to [only trust specific servers](./Account-Options#trusted-a
 
 ![DKIM header with SPF and DMARC result](images/header_arh.png)
 
+> [!CAUTION]
+> If you enable reading of the Authentication-Results header globally,
+> make sure all mail servers you have configured are writing the header!
+> Otherwise attackers could inject malicious results for servers not supporting
+> the Authentication-Results header.
+>
+> More information about which Authentication-Results header are trusted can be found
+> in the description of the account specific options.
+
 _Option available since version 1.3.0 (prior to 1.4.0 in Advanced)._
 
 # DNS
