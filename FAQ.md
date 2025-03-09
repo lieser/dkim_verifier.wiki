@@ -17,9 +17,11 @@ Note that extensions in older Thunderbird version there always running as privil
 See also https://support.mozilla.org/en-US/kb/permission-request-messages-thunderbird-extensions#w_have-full-unrestricted-access-to-thunderbird-and-your-computer
 
 ### DKIM and mailing list
+
 Most mailing list are breaking DKIM signatures by editing the subject or adding a footer. You can hide the DKIM header for this e-mails by adding a sign rule (more about it [here](./Sign-rules#hide-invalid-signatures-from-e-mails-received-through-a-mailing-list)).
 
 ### All or almost all e-mails with DKIM signature are failing with the same error
+
 Besides a bug, it may also be your mail provider, altering the incoming e-mails, for example by changing the encoding of the e-mail.
 Known mail provider/server to do so:
  - Outlook.com / Hotmail / Office365 / Microsoft SMTP Server
@@ -42,6 +44,7 @@ keep in mind that the verification can also be disabled on an per account basis 
 If you are not certain that the problem is caused by the mail provider, please report the issue and send some of the invalid e-mails as saved .eml files to lieser+dkim@posteo.net, so I can try to find out what the problem is. If you don't have such an e-mail without personal information that you don't want me to see, I could also first send you a signed e-mail.
 
 ### Does the add-on support multiple DKIM signatures?
+
 Partially. The add-on does verify all DKIM signatures, but because of space considerations, only shows the result of one of the signatures.
 
 The signature to be shown is determined by the following criteria:
@@ -62,14 +65,17 @@ As this does not have a security impact, the add-on still accepts underscores in
 # DNS
 
 ### The first verification after Thunderbird start takes more than 10 sec
+
 The add-on probably fails to connect to the first DNS server. Disable the loading of DNS servers from the OS configuration (this are tried first) and only include in the "DNS name server" field working DNS servers. More info about the DNS options can be found [here](./DNS).
 
 ### DNSSEC does not work
+
 Make sure you are using the [libunbound](./DNS#libunbound) resolver. The default [JavaScript DNS library](./DNS#javascript-dns-library) does not support DNSSEC. More info about the DNS options can be found [here](./DNS).
 
 # Policy
 
 ### The add-on incorrectly says that en e-mail should be signed
+
 There are two possible causes for this.
 
 ###### 1. A [sign rule](./Sign-rules) says the e-mail should be signed.
@@ -83,5 +89,6 @@ As this is only a heuristic it can produce false result. If you encounter such a
 # Linux
 
 ### [Linux] Verification fails with `No key found in DNS server`
+
 In some cases there is a problem with the local DNS forwarder "dnsmasq" returning no result even if the key exists.
 Disable the loading of DNS servers from the OS configuration to use a different DNS server. More info about the DNS options can be found [here](./DNS).

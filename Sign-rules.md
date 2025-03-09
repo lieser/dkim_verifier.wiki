@@ -5,18 +5,23 @@ _Versions before 4.x stored the rules in the dkimPolicy.sqlite SQLite database i
 # Rule format
 
 ### Domain
+
 Will be matched against the base domain of the From address. For example, the base domain for 'email.example.co.uk' is 'example.co.uk'.
 
 ### List-Id
+
 Will be matched against the list-id, if the e-mail was received through an e-mail list. Note that only the part between '&lt;' and '&gt;' of the List-Id header is the actual list-id. Only either the domain or the list-id is matched at the same time.
 
 ### From
+
 Will be matched against the From address. Use an '*' to match zero or more characters.
 
 ### SDID
+
 The domain by which the e-mails should be signed. If this is left empty, every SDID is allowed. More than one domain can be specified by separating them with a space.
 
 ### Rule type
+
 The type of the rule.
 
 1. E-mail must be signed by the specified SDID.
@@ -24,6 +29,7 @@ The type of the rule.
 3. E-mail doesn't have to be signed. If it is signed, it must be by the specified SDID. If the e-mail has an invlaid signature, it is treated as having no signature.
 
 ### Priority
+
 The priority of the rule. If more than one rule matches, the one with the highest priority is used.
 
 The default priorities are:
@@ -39,8 +45,8 @@ The default priorities are:
 | User inserted rules of type 1 | 3100 |
 | User inserted rules of type 2 | 3200 |
 
-
 ### Enabled
+
 1 if the rule is enabled, 0 if it is disabled.
 
 # Use cases

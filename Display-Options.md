@@ -1,4 +1,5 @@
 ### Enable highlighting of From header
+
 Highlights and/or colors the From address depending on the DKIM result.
 
 To choose a color enter the [HTML color name](http://www.w3schools.com/colors/colors_names.asp) or value.
@@ -7,6 +8,7 @@ There exist two special color names: `windowtext` for the default text color, an
 ![highlighting of From header](images/header_highlighting.png)
 
 ### Show DKIM header
+
 Chose when the DKIM header row should be shown.
 
 If the DKIM signature is correct, but there exist some minor issues, a warning icon is shown in the DKIM header. This warning icon has a tooltip with additional information.
@@ -14,11 +16,13 @@ If the DKIM signature is correct, but there exist some minor issues, a warning i
 ![DKIM header with warnings](images/header_warning.png)
 
 ### Show DKIM tooltip for From header
+
 Chose when the From header should have a tooltip with the detailed DKIM result.
 
 ![DKIM tooltip for From header](images/header_fromTooltip.png)
 
 ### Show the favicon of known signing domains before the From address
+
 Shows the favicon of the signing domain before the From address.
 This makes it easy to recognize that an e-mail is signed by the correct domain.
 The favicon has a tooltip with the detailed DKIM result.

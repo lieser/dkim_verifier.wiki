@@ -3,6 +3,7 @@ A description of the available DKIM Verifier options. A description of the accou
 # General
 
 ### Verify DKIM signatures
+
 If enabled the add-on verifies the DKIM signatures. This option does not affect the reading of the Authentication-Results header.
 
 In the account specific options, this behavior can be [changed for each account](./Account-Options#verify-dkim-signatures).
@@ -10,6 +11,7 @@ In the account specific options, this behavior can be [changed for each account]
 _Option available since version 1.5.0._
 
 ### Caching of the DKIM keys
+
 Set whether DKIM keys should be cached.
 Available options:
 - `Don't store DKIM keys`
@@ -21,11 +23,13 @@ If storing is enabled the stored keys can be viewed by pressing the `DKIM keys` 
 _Versions before 4.x stored the keys in the dkimKey.sqlite SQLite database in the profile directory._
 
 ### Save result of the verification
+
 If enabled the results of the verification is saved.
 
 The saved result of the currently viewed e-mail can be updated by selecting `Reverify DKIM signature` in the `DKIM` drop-down menu in the e-mail header.
 
 ### Read Authentication-Results header
+
 If enabled the add-on first tries to read the DKIM, [SPF](https://en.wikipedia.org/wiki/Sender_Policy_Framework) and [DMARC](https://en.wikipedia.org/wiki/DMARC) results from the [Authentication-Results header](https://en.wikipedia.org/wiki/Email_authentication#Authentication-Results) instead of verifying the DKIM signature.
 
 In the account specific options, this behavior can be [changed for each account](./Account-Options#read-authentication-results-header). It is also possible to [only trust specific servers](./Account-Options#trusted-authentication-servers).
@@ -41,20 +45,25 @@ DNS specific options. More Information can be found in [DNS Options](./DNS).
 # Policy
 
 ### Check if e-mail should be signed
+
 Enable this if the add-on should try to determine based on [sign rules](./Sign-rules) whether an e-mail should be signed.
 
 #### Use default rules
+
 If enabled the default [sign rules](./Sign-rules) are used in addition to the ones created by the user.
 
 #### Automatically add rules based on viewed DKIM signed e-mails
+
 If this is enabled the add-on adds a [sign rule](./Sign-rules) for every viewed e-mail with a valid DKIM signature for which no [sign rule](./Sign-rules) yet exist.
 
 ##### Only if the From address is in the SDID
+
 If this is enabled [sign rules](./Sign-rules) are only automatically added if the From address is in the SDID.
 
 _Option available since version 1.1.0._
 
 ##### Reach of automatically added sign rules
+
 Slecte which addresses the automatically added [sign rule](./Sign-rules) should affect.
 
 Available options (example for an e-mail from _from<span></span>@subdomain.example.com_):
@@ -65,14 +74,17 @@ Available options (example for an e-mail from _from<span></span>@subdomain.examp
 _Option available since version 1.1.0._
 
 #### Allow also subdomains of the SDIDs
+
 If enabled, the SDID in the DKIM signature must not be exactly the same as the one specified in the [sign rule](./Sign-rules), but can also be a subdomain.
 
 _Option available since version 1.2.0._
 
 #### Treat wrong SDID as a warning instead of an error
+
 Normally a SDID different from the one specified in the matched [sign rule](./Sign-rules) results in an invalid DKIM signature. Enable this it should be treated as a warning instead.
 
 #### Use DMARC to heuristically determine if an e-mail should be signed
+
 If this is enabled and no matching [sign rule](./Sign-rules) was found for an e-mail, the add-on tries to determine if the e-mail should be signed based on [DMARC](https://en.wikipedia.org/wiki/DMARC). As this uses [DMARC](https://en.wikipedia.org/wiki/DMARC) in a non standard conform way the result may not always be right.
 
 It works in the following way:
@@ -81,6 +93,7 @@ If a valid [DMARC](https://en.wikipedia.org/wiki/DMARC) entry is found for the d
 _Option available since version 1.1.0._
 
 #### "Signers rules" and "Default signers rules" button
+
 By pressing the `Signers rules` or `Default signers rules` button the user specific and the default [sign rules](./Sign-rules) can be viewed. At the `Signers rules` button the user specific [sign rules](./Sign-rules) can also be added, modified or deleted.
 
 ### Warn about unsigned headers that are recommended to be signed
@@ -97,21 +110,27 @@ Note that besides the From header the DKIM standard itself does not require any 
 _Option available since version 5.1.0._
 
 # Display
+
 With this options it can be specified how the result for the DKIM signature should be shown. More Information can be found in [Display Options](./Display-Options).
 
 # Advanced
+
 ### Enable debugging
+
 If enabled not only errors but debugging information too is shown in the Error Console. Details about the available debug options can be found [here](./Debug).
 
 ### Show detailed error reasons
+
 Show more detailed error reasons for why a signature verification failed. This can be very technical, so a deeper knowledge of the DKIM standard is required to understand them.
 
 _Option available since version 1.4.0._
 
 ### Still verify the signature, if a domain is only testing DKIM
+
 Normally an e-mail signed by a domain which is only testing DKIM is treated as not being signed. Only if this is enabled will the DKIM signature be verified and the result shown. A warning will be added if the domain is testing DKIM.
 
 ### Indicate successful DNSSEC validation with a lock after the SDID
+
 If the DKIM key was successfully validated by DNSSEC, a Lock is shown after the SDID. This only works if the selected DNS resolver supports [DNSSEC](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions).
 
 ![Image of Lock after the SDID](images/header_dnssecLock.png)
@@ -119,6 +138,7 @@ If the DKIM key was successfully validated by DNSSEC, a Lock is shown after the 
 _Option available since version 1.6.0._
 
 ### Reading the Authentication-Results header replaces the add-ons verification
+
 If disabled, the result of the Authentication-Results header is shown in addition to the DKIM verification result of the add-on. Note that the reading of the Authentication-Results must be enabled separately.
 
 ![Image of add-ons result and Authentication-Results header shown alongside](images/header_arhNoReplace.png)
@@ -126,6 +146,7 @@ If disabled, the result of the Authentication-Results header is shown in additio
 _Option available since version 1.6.0._
 
 ### Try to read non RFC compliant Authentication-Results header
+
 If enabled, the following violations of the [RFC 7601](https://tools.ietf.org/html/rfc7601) are ignored while parsing the Authentication-Results header:
 - trailing `;` at the end of the header
 - `/` in the `header.b` (or another) property, even if it is not in a *quoted-string*
@@ -134,19 +155,23 @@ If enabled, the following violations of the [RFC 7601](https://tools.ietf.org/ht
 _Option available since version 2.0.0._
 
 ### Treat ill-formed AUID tag as
+
 Specify how an ill-formed AUID tag should be treated. According to the [RFC 6376](http://tools.ietf.org/html/rfc6376) this is an error. The default is `warning` because this is only a violation with small effect and some legitimate DKIM signature are violating this.
 
 ### Treat ill-formed selector tag as
+
 Specify how an ill-formed but still usable selector tag should be treated. According to the [RFC 6376](http://tools.ietf.org/html/rfc6376) this is an error. The default is `warning` because this is only a violation with small effect and some legitimate DKIM signature are violating this.
 
 _Option available since version 1.3.0._
 
 ### Treat DKIM key not signed by DNSSEC as
+
 Specify how an DKIM key not not signed by [DNSSEC](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions) should be treated. This only works if the selected DNS resolver supports [DNSSEC](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions).
 
 If the DKIM keys are stored they can be set to secure manually in the options or by selecting `Mark DKIM key as secure` in the `DKIM` drop-down menu in the e-mail header.
 
 ### Treat rsa-sha1 sign algorithm as
+
 Specify how the usage of the `rsa-sha1` algorithm for signing is treated. As [SHA-1](https://en.wikipedia.org/wiki/SHA-1) is no longer considered secure, usage of `rsa-sha1` in DKIM was forbidden by the [RFC 8301](https://tools.ietf.org/html/rfc8301).
 
 The default is `warning` only because `rsa-sha1` seems to be still widely used, and **not** because this is not considered a security risk.

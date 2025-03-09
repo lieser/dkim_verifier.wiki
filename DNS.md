@@ -21,6 +21,7 @@ A SOCKS v5 or SOCKS v5 Proxy can be configured to be used for the connection to 
 If set to true, all DNS servers are set to alive again after a *no DNS Server alive* error occurs.
 
 ##### `extensions.dkim_verifier.dns.timeout_read_write` (Integer)
+
 *Removed in 4.0.0. It will now have the same value as `DNS connect timeout`*
 
 Timeout for sending and receiving data to the DNS server. To enable it, the preference must first be created.
@@ -48,6 +49,7 @@ For Windows, builds of the libunbound library are provided at https://github.com
 6. Enable `Path relative to profile directory`.
 
 ### [Linux] Install the libunbound library with the package manager
+
 1. Install the libunbound2 package.
 2. Open the DKIM_Verifier's Options > *General* > *DNS*
 3. Select Resolver `libunbound`
@@ -57,6 +59,7 @@ For Windows, builds of the libunbound library are provided at https://github.com
 _Tested under Ubuntu._
 
 ### [OSX] Install from Source
+
 1. Download and install libunbound from https://www.unbound.net/download.html
 2. Open the DKIM_Verifier's Options > *General* > *DNS*
 3. Select Resolver `libunbound`
@@ -68,17 +71,21 @@ _Tested under Ubuntu._
 7. Restart Thunderbird
 
 ### Advanced options
+
 ##### `dns.dnssec.trustAnchor` (String)
+
 Trust anchor to use for DNSSEC. Multiple trust anchors can be specified by seperating them with `;`.
 
 _Multiple trust anchors supported since version 1.7.0_
 
 ##### `extensions.dkim_verifier.dns.libunbound.conf` (String)
+
 *In 4.x this must still be set via Thunderbird's config editor*
 
 Path to a [unbound.conf](http://unbound.net/documentation/unbound.conf.html) file to be loaded through `ub_ctx_config`.
 
 ##### `extensions.dkim_verifier.dns.libunbound.debuglevel` (Integer)
+
 *In 4.x this must still be set via Thunderbird's config editor*
 
 A debug level to be set through `ub_ctx_debuglevel`.
