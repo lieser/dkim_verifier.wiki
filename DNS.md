@@ -1,4 +1,4 @@
-At the moment one can chose between two resolvers, the [JavaScript DNS library ](./DNS#javascript-dns-library) and [libunbound](./DNS#libunbound).
+At the moment one can chose between two resolvers, the [JavaScript DNS library](./DNS#javascript-dns-library) and [libunbound](./DNS#libunbound).
 
 If the `Get DNS servers from OS configuration` option is enabled,
 the resolvers will first try to use the DNS servers configured in the OS.
@@ -73,7 +73,7 @@ For Windows, builds of the libunbound library are provided at <https://github.co
 4. Set path to `libunbound.so.2`.
 5. Disable `Path relative to profile directory`.
 
-_Tested under Ubuntu._
+*Tested under Ubuntu.*
 
 ### [OSX] Install from Source
 
@@ -81,8 +81,8 @@ _Tested under Ubuntu._
 2. Open the DKIM_Verifier's Options > *General* > *DNS*
 3. Select Resolver `libunbound`
 4. If you have also installed the unbound server daemon and want to use it for caching:
-  1. Disable `Get DNS server from OS configuration`
-  3. Set DNS server to `127.0.0.1:53`
+    1. Disable `Get DNS server from OS configuration`
+    2. Set DNS server to `127.0.0.1:53`
 5. Disable `Path relative to profile directory`
 6. Set path to `[your-prefix-here]/lib/libunbound.2.dylib`
 7. Restart Thunderbird
@@ -93,16 +93,16 @@ _Tested under Ubuntu._
 
 Trust anchor to use for DNSSEC. Multiple trust anchors can be specified by seperating them with `;`.
 
-_Multiple trust anchors supported since version 1.7.0_
+*Multiple trust anchors supported since version 1.7.0.*
 
 ##### `extensions.dkim_verifier.dns.libunbound.conf` (String)
 
-*In 4.x this must still be set via Thunderbird's config editor*
+*In 4.x this must still be set via Thunderbird's config editor.*
 
 Path to a [unbound.conf](http://unbound.net/documentation/unbound.conf.html) file to be loaded through `ub_ctx_config`.
 
 ##### `extensions.dkim_verifier.dns.libunbound.debuglevel` (Integer)
 
-*In 4.x this must still be set via Thunderbird's config editor*
+*In 4.x this must still be set via Thunderbird's config editor.*
 
 A debug level to be set through `ub_ctx_debuglevel`.

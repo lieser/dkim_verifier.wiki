@@ -5,6 +5,7 @@ which is not sufficient for this add-on.
 The add-on therefore needs some privileged code (so called *experiments*) to add the missing functionality.
 
 The current things done via the privileged code are:
+
 - extending the header to show the DKIM result
 - DNS queries
 - getting access to the settings from older add-on versions
@@ -27,16 +28,17 @@ You can hide the DKIM header for this e-mails by adding a sign rule (more about 
 Besides a bug, it may also be your mail provider, altering the incoming e-mails,
 for example by changing the encoding of the e-mail.
 Known mail provider/server to do so:
- - Outlook.com / Hotmail / Office365 / Microsoft SMTP Server
- - Verizon (USA)
- - Sendmail (for `text/plain` if specified by the F=9 delivery agent flag, see `5.4.  M -- Define Mailer`
-   in the Sendmail [Installation and Operation Guide](https://www.sendmail.com/pdfs/open_source/installation_and_op_guide.pdf))
- - Postfix if a line is to long (see [smtp_line_length_limit](http://www.postfix.org/postconf.5.html#smtp_line_length_limit)
+
+- Outlook.com / Hotmail / Office365 / Microsoft SMTP Server
+- Verizon (USA)
+- Sendmail (for `text/plain` if specified by the F=9 delivery agent flag, see `5.4.  M -- Define Mailer`
+  in the Sendmail [Installation and Operation Guide](https://www.sendmail.com/pdfs/open_source/installation_and_op_guide.pdf))
+- Postfix if a line is to long (see [smtp_line_length_limit](http://www.postfix.org/postconf.5.html#smtp_line_length_limit)
    option and <https://tools.ietf.org/html/rfc5321#section-4.5.3.1.6>)
-   - Senders known to sometimes exceed the default limit:
-     - Steam
-   - Mail providers that are known to be affected by this:
-     - Posteo
+  - Senders known to sometimes exceed the default limit:
+    - Steam
+  - Mail providers that are known to be affected by this:
+    - Posteo
 
 In case the receiving server is altering incoming e-mails,
 [enabling the reading of the Authentication-Results header](https://github.com/lieser/dkim_verifier/wiki/Options#read-authentication-results-header)
@@ -100,7 +102,7 @@ More info about the DNS options can be found [here](./DNS).
 
 There are two possible causes for this.
 
-###### 1. A [sign rule](./Sign-rules) says the e-mail should be signed.
+###### 1. A [sign rule](./Sign-rules) says the e-mail should be signed
 
 Search in the "Signers rules" and "Default signers rules" for the responsible rule.
 If the rule is in "Signers rules" either modify or remove it.
@@ -109,7 +111,7 @@ Until this is fixed in the default rules you can either create a custom rule
 overwriting the responsible default one (example [here](./Sign-rules#disable-should-be-signed-by--error))
 or disable the usage of the default rules completely.
 
-######  2. `Use DMARC to heuristically determinate if an e-mail should be signed` is enabled
+###### 2. `Use DMARC to heuristically determinate if an e-mail should be signed` is enabled
 
 As this is only a heuristic it can produce false result.
 If you encounter such a false result create a custom [sign rule](./Sign-rules) for the problematic domain

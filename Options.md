@@ -16,6 +16,7 @@ _Option available since version 1.5.0._
 
 Set whether DKIM keys should be cached.
 Available options:
+
 - `Don't store DKIM keys`
 - `Store DKIM keys`
 - `Store DKIM keys and compare them with the current key`
@@ -79,6 +80,7 @@ _Option available since version 1.1.0._
 Slecte which addresses the automatically added [sign rule](./Sign-rules) should affect.
 
 Available options (example for an e-mail from _from<span></span>@subdomain.example.com_):
+
 - `for From address` effects only e-mails from _from<span></span>@subdomain.example.com_
 - `for subdomain` effects all e-mails from _subdomain.example.com_
 - `for base domain` effects all e-mails from _example.com_
@@ -186,6 +188,7 @@ _Option available since version 1.6.0._
 
 If enabled, the following violations of the [RFC 7601](https://tools.ietf.org/html/rfc7601)
 are ignored while parsing the Authentication-Results header:
+
 - trailing `;` at the end of the header
 - `/` in the `header.b` (or another) property, even if it is not in a *quoted-string*
 - `:` in the `header.b` (or another) property, even if it is not in a *quoted-string* (_since version 5.4.0_)

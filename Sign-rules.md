@@ -66,6 +66,7 @@ Normally a warning is shown if the from address is not in the SDID of the signat
 You can disable this for specific addressees by adding a rule.
 
 For example, for an email from `from@subdomain.example.com` signed by `signer.com`, add the following rule:
+
 * Domain: `example.com`
 * List-Id: leave it empty
 * From: `*` for the complete domain, `*@subdomain.example.com` for the subdomain,
@@ -85,6 +86,7 @@ If you don't want to hide invalid signatures completely,
 you can add a rule to hide invalid signatures only then received through a specific mailing list.
 
 For example, for a mailing list with the List-Id header `List-Id: a mailing list <list.example.com>`, add the following rule:
+
 * Domain: leave it empty
 * List-Id: `list.example.com`
 * From: `*`
@@ -102,6 +104,7 @@ but it produces a false result of "Should be signed by ..." for a specific domai
 use the sign rules to add an explicit exception for this domain.
 
 For example, for an email from `from@subdomain.example.com` add the following rule:
+
 * Domain: `example.com`
 * List-Id: leave it empty
 * From: `*` for the complete domain, `*@subdomain.example.com` for the subdomain,

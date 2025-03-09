@@ -67,7 +67,7 @@ Default is "Debug".
 
 ### extensions.dkim_verifier.logging.dump
 
-*Removed in 4.0.0*
+*Removed in 4.0.0.*
 
 Log level for the native console.
 Available log levels are "Fatal", "Error", "Warn", "Info", "Config", "Debug", "Trace", "All".
@@ -76,7 +76,7 @@ Default is "Debug".
 
 ### extensions.dkim_verifier.debugLevel
 
-*Removed in 4.0.0*
+*Removed in 4.0.0.*
 
 ##### 0
 
