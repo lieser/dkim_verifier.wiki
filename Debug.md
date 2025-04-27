@@ -1,17 +1,26 @@
 # View error and debug messages
 
+## Error Console
+
 All error and debug messages are by default logged to the *JS* category of the *Error Console*.
 The *Error Console* is accessible in the Thunderbird menu under `Tools > Developer Tools > Error Console`
 (in older versions under `Tools > Error Console`) or by pressing the keyboard shortcut `Ctrl+Shift+J`.
+
+![View of the Error Console](images/error_console.png)
 
 By default only errors are logged. Debug messages can be enabled in the advanced preferences of the add-on.
 
 If you do not see any messages, make sure that `Show Content Messages` is enabled in the gear icon on the top right.
 
-The messages are also shown in the debugging view of the add-on (see also <https://extensionworkshop.com/documentation/develop/debugging/>).
+## Developer tools
+
+The messages are also shown in the developer tools for add-ons (see also <https://extensionworkshop.com/documentation/develop/debugging/>).
 Note however that the log messages of the experiments (e.g. the DNS resolvers) do not show up there.
 They will only show up in the *Error Console* and in the debugger for Thunderbird itself
 (which must also be used to debug the experiments code).
+
+To open the developer tools go to the *Add-ons Manager*, click on the gears icon in the right top and select *Debug Add-ons*.
+In the debugging tab that opens click the *Inspect* button under the entry for the DKIM Verifier add-on.
 
 # Set hidden options
 
