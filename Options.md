@@ -24,7 +24,7 @@ Available options:
 If storing is enabled the stored keys can be viewed by pressing the `DKIM keys` button.
 There keys can also be deleted or changed.
 
-> [!NOTE]
+> [!IMPORTANT]
 > Sadly a few domains are changing DKIM keys while keeping the same selector.
 > With the caching of DKIM keys this can result in the add-on incorrectly reporting invalid DKIM signatures.
 >
