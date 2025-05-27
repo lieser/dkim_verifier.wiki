@@ -117,4 +117,4 @@ For example, for an email from `from@subdomain.example.com` add the following ru
 * Enabled: true
 
 If you want to add the exception only for the From address you can also do it by clicking
-"Add must be signed exception" in the "Other Actions" drop-down menu in the e-mail header.
+"Add must be signed exception" in the pop-up of the DKIM button in the e-mail header.

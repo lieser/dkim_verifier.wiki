@@ -23,8 +23,10 @@ Available options:
 
 If storing is enabled the stored keys can be viewed by pressing the `DKIM keys` button.
 There keys can also be deleted or changed.
+
 To update the used DKIM key of the currently viewed e-mail select `Update DKIM key`
-in the `DKIM` drop-down menu in the e-mail header (although this should almost never be necessary).
+in the pop-up of the DKIM button in the e-mail header.
+This is useful in case the domain changed the DKIM key while reusing the same selector.
 
 _Versions before 4.x stored the keys in the dkimKey.sqlite SQLite database in the profile directory._
 
@@ -33,7 +35,7 @@ _Versions before 4.x stored the keys in the dkimKey.sqlite SQLite database in th
 If enabled the results of the verification is saved.
 
 The saved result of the currently viewed e-mail can be updated by selecting `Reverify DKIM signature`
-in the `DKIM` drop-down menu in the e-mail header.
+in the pop-up of the DKIM button in the e-mail header.
 
 ### Read Authentication-Results header
 
@@ -227,7 +229,7 @@ should be treated.
 This only works if the selected DNS resolver supports [DNSSEC](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions).
 
 If the DKIM keys are stored they can be set to secure manually in the options or by selecting
-`Mark DKIM key as secure` in the `DKIM` drop-down menu in the e-mail header.
+`Mark DKIM key as secure` in the pop-up of the DKIM button in the e-mail headerr.
 
 ### Treat rsa-sha1 sign algorithm as
 
