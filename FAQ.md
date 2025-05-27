@@ -61,8 +61,8 @@ I could also first send you a signed e-mail.
 
 ### Does the add-on support multiple DKIM signatures?
 
-Partially. The add-on does verify all DKIM signatures, but because of space considerations,
-only shows the result of one of the signatures.
+The add-on does verify all DKIM signatures, but because of space considerations,
+only shows the result of one of the signatures in the DKIM header and tooltips.
 
 The signature to be shown is determined by the following criteria:
 
@@ -71,6 +71,9 @@ The signature to be shown is determined by the following criteria:
 2. Whether there exist warnings for a valid signature
 
 3. Whether the From address is in the SDID or the List-ID is in the SDID
+
+The add-on also has a details view of the DKIM signatures in the DKIM button pop-up.
+The details view will show all DKIM signatures in the e-mail.
 
 ### The add-on gives the warning `Selector tag is ill-formed`
 
