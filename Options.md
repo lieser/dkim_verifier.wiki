@@ -24,6 +24,13 @@ Available options:
 If storing is enabled the stored keys can be viewed by pressing the `DKIM keys` button.
 There keys can also be deleted or changed.
 
+> [!NOTE]
+> Sadly a few domains are changing DKIM keys while keeping the same selector.
+> With the caching of DKIM keys this can result in the add-on incorrectly reporting invalid DKIM signatures.
+>
+> See below for an easy way to update a cached DKIM key,
+> which you may want to do after the add-on reports an invalid DKIM signature.
+
 To update the used DKIM key of the currently viewed e-mail select `Update DKIM key`
 in the pop-up of the DKIM button in the e-mail header.
 This is useful in case the domain changed the DKIM key while reusing the same selector.
