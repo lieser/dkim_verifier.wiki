@@ -210,6 +210,9 @@ are ignored while parsing the Authentication-Results header:
 - trailing `;` at the end of the header
 - `/` in the `header.b` (or another) property, even if it is not in a *quoted-string*
 - `:` in the `header.b` (or another) property, even if it is not in a *quoted-string* (_since version 5.4.0_)
+- Violations done by Outlook (_since version 6.1.0_):
+  - Missing authentication service identifier field (`authserv-id`).
+  - `action=<...>` property name not being in the form of with a `<ptype>.<property>`.
 
 _Option available since version 2.0.0._
 

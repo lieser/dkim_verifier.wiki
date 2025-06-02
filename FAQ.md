@@ -1,3 +1,26 @@
+<!-- markdownlint-capture -->
+<!-- markdownlint-disable ul-indent -->
+
+- [General](#general)
+    - [Why does the add-on need full, unrestricted access to Thunderbird?](#why-does-the-add-on-need-full-unrestricted-access-to-thunderbird)
+    - [DKIM and mailing list](#dkim-and-mailing-list)
+    - [All or almost all e-mails with DKIM signature are failing with the same error](#all-or-almost-all-e-mails-with-dkim-signature-are-failing-with-the-same-error)
+    - [Does the add-on support multiple DKIM signatures?](#does-the-add-on-support-multiple-dkim-signatures)
+    - [The add-on gives the warning `Selector tag is ill-formed`](#the-add-on-gives-the-warning-selector-tag-is-ill-formed)
+- [DNS](#dns)
+    - [The first verification after Thunderbird start takes more than 10 sec](#the-first-verification-after-thunderbird-start-takes-more-than-10-sec)
+    - [DNSSEC does not work](#dnssec-does-not-work)
+- [Policy](#policy)
+    - [The add-on incorrectly says that en e-mail should be signed](#the-add-on-incorrectly-says-that-en-e-mail-should-be-signed)
+          - [1. A sign rule says the e-mail should be signed](#1-a-sign-rule-says-the-e-mail-should-be-signed)
+          - [2. `Use DMARC to heuristically determinate if an e-mail should be signed` is enabled](#2-use-dmarc-to-heuristically-determinate-if-an-e-mail-should-be-signed-is-enabled)
+- [Linux](#linux)
+    - [\[Linux\] Verification fails with `No key found in DNS server`](#linux-verification-fails-with-no-key-found-in-dns-server)
+
+<!-- markdownlint-restore -->
+
+# General
+
 ### Why does the add-on need full, unrestricted access to Thunderbird?
 
 Thunderbird's MailExtension (also called WebExtension) only provide a limited API,
@@ -46,12 +69,15 @@ In case the receiving server is altering incoming e-mails,
 [enabling the reading of the Authentication-Results header](https://github.com/lieser/dkim_verifier/wiki/Options#read-authentication-results-header)
 instead of a client side verification may be an option for you.
 
-Note for Outlook:
-Unfortunately Outlook writes the Authentication-Results header in an invalid format that the add-on can not read.
-So enabling the reading of the Authentication-Results header does not help for Outlook (more info [here](https://github.com/lieser/dkim_verifier/issues/300#issuecomment-1428735628),
-adding support for it is tracked in [issue #423](https://github.com/lieser/dkim_verifier/issues/423)).
-If you have also accounts from different providers in Thunderbird that work without a problem,
-keep in mind that the verification can also be disabled on an per account basis (<https://github.com/lieser/dkim_verifier/wiki/Account-Options>).
+> [!NOTE]
+> Note for Outlook:
+>
+> Unfortunately Outlook writes the Authentication-Results header in an invalid format.
+> You will also need to enabled the [reading of non RFC compliant Authentication-Results header](https://github.com/lieser/dkim_verifier/wiki/Options#try-to-read-non-rfc-compliant-authentication-results-header).
+
+> [!TIP]
+> If you have also accounts from different providers in Thunderbird that work without a problem,
+> keep in mind that the verification can also be disabled on an per account basis (<https://github.com/lieser/dkim_verifier/wiki/Account-Options>).
 
 If you are not certain that the problem is caused by the mail provider,
 please report the issue and send some of the invalid e-mails as saved .eml files to <lieser+dkim@posteo.net>,
