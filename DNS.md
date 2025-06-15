@@ -52,18 +52,52 @@ Important: libunbound accepts only IP4 or IP6 addresses (without port) for the `
 
 ### [Windows] Use a pre-build libunbound library
 
+> [!NOTE]
+> The un-official build is easier to set-up because it only needs one DLL,
+> but the provided version can be outdated.
+>
+> Using the official binaries is more complicated to setup.
+> And there is no guarantee the description here works with the latest Unbound release.
+> The advantage is that if it works you can always use the latest libunbound version.
+
+#### Use the un-official build
+
 For Windows, builds of the libunbound library are provided at <https://github.com/lieser/libunbound-builds>.
 
 1. Download the latest release from <https://github.com/lieser/libunbound-builds/releases>.
    - Make sure you download the same version (*32-bit*/*64-bit*) as your Thunderbird installations has.
      If you are unsure which version of Thunderbird you have, check under *Help* > *About Thunderbird*.
 2. Open the zip file and copy the included `libunbound-8.dll` file to the `extensions` folder in your Thunderbird profile.
-   - You can also chose a different location.
+   - You can also chose a different target location.
 3. Open the DKIM_Verifier's Options > *General* > *DNS*.
 4. Select Resolver `libunbound`.
 5. Set the path to `extensions/libunbound-8.dll`.
    - Make sure you adapt this and the following step if you have chosen a different location in step 2.
 6. Enable `Path relative to profile directory`.
+
+#### Use the official download of binaries
+
+> [!IMPORTANT]
+> For 32-bit this is currently broken because of a dependency on a missing `libgcc_s_dw2-1.dll`.
+
+1. Download the latest *Binaries (no install)* release from <https://nlnetlabs.nl/projects/unbound/download/>.
+   - Make sure you download the same version (*32-bit*/*64-bit*) as your Thunderbird installations has.
+     The download not explicitly marked as 32-bit is the 64-bit version.
+     If you are unsure which version of Thunderbird you have, check under *Help* > *About Thunderbird*.
+2. Open the zip file and copy form the subfolder `libunbound` the following files to the `extensions`
+   folder in your Thunderbird profile:
+   - 32-bit: `libcrypto-3.dll`, `libssl-3.dll` and `libunbound-8.dll`
+   - 64-bit: `libcrypto-3-x64.dll`, `libssl-3-x64.dll` and `libunbound-8.dll`
+   - You can also chose a different target location.
+3. Open the DKIM_Verifier's Options > *General* > *DNS*.
+4. Select Resolver `libunbound`.
+5. Set the path to:
+   - 32-bit: `extensions/libcrypto-3.dll;extensions/libssl-3.dll;extensions/libunbound-8.dll`.
+   - 64-bit: `extensions/libcrypto-3-x64.dll;extensions/libssl-3-x64.dll;extensions/libunbound-8.dll`.
+   - Make sure you adapt this and the following step if you have chosen a different location in step 2.
+6. Enable `Path relative to profile directory`.
+
+*Tested with Unbound version 1.23.0.*
 
 ### [Linux] Install the libunbound library with the package manager
 
