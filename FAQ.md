@@ -15,8 +15,6 @@
     - [DNSSEC does not work](#dnssec-does-not-work)
 - [Policy](#policy)
     - [The add-on incorrectly says that en e-mail should be signed](#the-add-on-incorrectly-says-that-en-e-mail-should-be-signed)
-          - [1. A sign rule says the e-mail should be signed](#1-a-sign-rule-says-the-e-mail-should-be-signed)
-          - [2. `Use DMARC to heuristically determinate if an e-mail should be signed` is enabled](#2-use-dmarc-to-heuristically-determinate-if-an-e-mail-should-be-signed-is-enabled)
 - [Linux](#linux)
     - [\[Linux\] Verification fails with `No key found in DNS server`](#linux-verification-fails-with-no-key-found-in-dns-server)
 
@@ -233,6 +231,7 @@ More info about the DNS options can be found [here](./DNS).
 
 There are two possible causes for this.
 
+<!-- omit in toc -->
 ###### 1. A [sign rule](./Sign-rules) says the e-mail should be signed
 
 Search in the "Signers rules" and "Default signers rules" for the responsible rule.
@@ -242,6 +241,7 @@ Until this is fixed in the default rules you can either create a custom rule
 overwriting the responsible default one (example [here](./Sign-rules#disable-should-be-signed-by--error))
 or disable the usage of the default rules completely.
 
+<!-- omit in toc -->
 ###### 2. `Use DMARC to heuristically determinate if an e-mail should be signed` is enabled
 
 As this is only a heuristic it can produce false result.
