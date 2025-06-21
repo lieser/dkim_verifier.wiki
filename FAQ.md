@@ -117,12 +117,12 @@ and another provider that is know to not change e-mails (e.g. GMail).
 Note that it should really be a single mail with multiple recipients,
 not just the same content in two similar e-mails.
 Then you can save both received e-mails in Thunderbird as *.eml* files,
-and compare them with your proffered diff tool.
+and compare them with your preferred diff tool.
 
 <!-- omit in toc -->
 #### Check if the signature creation was done correct
 
-Some error like e.g. `Signature is ill-formed` or `DKIM key is invalid` hints to it being already
+Some errors like e.g. `Signature is ill-formed` or `DKIM key is invalid` hints to it being already
 an issue on the sender side.
 Most common modifications done to the headers to not include breaking the syntax of the DKIM signature itself.
 
@@ -173,7 +173,7 @@ The signed headers will not be checked, and can also not be trusted!
 > [!TIP]
 > In the [debug log](https://github.com/lieser/dkim_verifier/wiki/Debug#view-error-and-debug-messages)
 > this error is reported as a `DKIM_SIGERROR_CORRUPT_BH` error.
-> You can look for that if you are using a different language than than English and are unsure if
+> You can look for that if you are using a different language than English and are unsure if
 > the translation matches this error.
 
 ### What does the result "Invalid (Signature is wrong)" mean?
@@ -193,12 +193,12 @@ The signature verification can fail because:
 >
 > If you are however only investigating why the DKIM signature failed,
 > and assume the changed done were not malicious,
-> this strongly hints to a problem with the signed headers.
+> this strongly hints to a problem with the signed headers or the wrong DKIM key.
 
 > [!TIP]
 > In the [debug log](https://github.com/lieser/dkim_verifier/wiki/Debug#view-error-and-debug-messages)
 > this error is reported as a `DKIM_SIGERROR_BADSIG` error.
-> You can look for that if you are using a different language than than English and are unsure if
+> You can look for that if you are using a different language than English and are unsure if
 > the translation matches this error.
 
 ### The add-on gives the warning `Selector tag is ill-formed`
