@@ -64,6 +64,7 @@ Known mail provider/server to do so:
     - Steam
   - Mail providers that are known to be affected by this:
     - Posteo
+- ProtonMail Bridge
 
 In case the receiving server is altering incoming e-mails,
 [enabling the reading of the Authentication-Results header](https://github.com/lieser/dkim_verifier/wiki/Options#read-authentication-results-header)
