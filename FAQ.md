@@ -5,6 +5,7 @@
     - [Why does the add-on need full, unrestricted access to Thunderbird?](#why-does-the-add-on-need-full-unrestricted-access-to-thunderbird)
     - [DKIM and mailing list](#dkim-and-mailing-list)
     - [All or almost all e-mails with DKIM signature are failing with the same error](#all-or-almost-all-e-mails-with-dkim-signature-are-failing-with-the-same-error)
+    - [How can I investigate why an e-mail fails the DKIM verification?](#how-can-i-investigate-why-an-e-mail-fails-the-dkim-verification)
     - [Does the add-on support multiple DKIM signatures?](#does-the-add-on-support-multiple-dkim-signatures)
     - [What does the result "Invalid (E-Mail was modified)" mean?](#what-does-the-result-invalid-e-mail-was-modified-mean)
     - [What does the result "Invalid (Signature is wrong)" mean?](#what-does-the-result-invalid-signature-is-wrong-mean)
@@ -87,6 +88,64 @@ please report the issue and send some of the invalid e-mails as saved .eml files
 so I can try to find out what the problem is.
 If you don't have such an e-mail without personal information that you don't want me to see,
 I could also first send you a signed e-mail.
+
+### How can I investigate why an e-mail fails the DKIM verification?
+
+The verification can fail because of the following reasons:
+
+1. The e-mail was modified during transit or the receiving side. This is the most common case.
+2. An error already happened during the creation of the DKIM signature,
+   and the signature was never valid.
+3. There is an error in the verification done by the add-on.
+
+> [!TIP]
+> See also further below in the FAQ for a more detailed descriptions of some common errors.
+
+<!-- omit in toc -->
+#### Check what in the e-mail was modified
+
+The way DKIM signatures work they only give the information if something was modified or not.
+But it gives no information about what exactly the change was.
+
+This means the only way to tell what the change was it to first guess it.
+And then confirm the guess by reverting the change and re-verifying the signature.
+Without having the original to compare too this can be hard to impossible.
+
+If you have an e-mail that can reproduce the problem:
+The best way is to send a single e-mail with the recipient being both the affected e-mail address
+and another provider that is know to not change e-mails (e.g. GMail).
+Note that it should really be a single mail with multiple recipients,
+not just the same content in two similar e-mails.
+Then you can save both received e-mails in Thunderbird as *.eml* files,
+and compare them with your proffered diff tool.
+
+<!-- omit in toc -->
+#### Check if the signature creation was done correct
+
+Some error like e.g. `Signature is ill-formed` or `DKIM key is invalid` hints to it being already
+an issue on the sender side.
+Most common modifications done to the headers to not include breaking the syntax of the DKIM signature itself.
+
+Enable [Show detailed error reasons](https://github.com/lieser/dkim_verifier/wiki/Options#show-detailed-error-reasons)
+in the advanced options.
+This can already give a more detailed reason why the add-on does not accept the DKIM signature.
+
+Use some other e-mail provider on the receiving side.
+If you have the same problems with the sender with all providers it is probably either
+a problem on the sender, or in the add-on.
+
+<!-- omit in toc -->
+#### Check if the verification done by the add-on is correct
+
+The easiest way to check if it is an error in the add-on is to use another local DKIM verifier,
+and compared the results.
+
+The most easily used other local verifier is probably the `dkimverify` script from [dkimpy](https://pypi.org/project/dkimpy/).
+This requires Python to be installed.
+
+> [!TIP]
+> If you are interested in more technical details about whats needs to be done to verify a DKIM signature
+> see also e.g. <https://debugging.works/blog/verify-dkim-signature/>.
 
 ### Does the add-on support multiple DKIM signatures?
 
