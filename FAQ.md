@@ -6,6 +6,8 @@
     - [DKIM and mailing list](#dkim-and-mailing-list)
     - [All or almost all e-mails with DKIM signature are failing with the same error](#all-or-almost-all-e-mails-with-dkim-signature-are-failing-with-the-same-error)
     - [Does the add-on support multiple DKIM signatures?](#does-the-add-on-support-multiple-dkim-signatures)
+    - [What does the result "Invalid (E-Mail was modified)" mean?](#what-does-the-result-invalid-e-mail-was-modified-mean)
+    - [What does the result "Invalid (Signature is wrong)" mean?](#what-does-the-result-invalid-signature-is-wrong-mean)
     - [The add-on gives the warning `Selector tag is ill-formed`](#the-add-on-gives-the-warning-selector-tag-is-ill-formed)
 - [DNS](#dns)
     - [The first verification after Thunderbird start takes more than 10 sec](#the-first-verification-after-thunderbird-start-takes-more-than-10-sec)
@@ -101,6 +103,44 @@ The signature to be shown is determined by the following criteria:
 
 The add-on also has a details view of the DKIM signatures in the DKIM button pop-up.
 The details view will show all DKIM signatures in the e-mail.
+
+### What does the result "Invalid (E-Mail was modified)" mean?
+
+The error `E-Mail was modified` means the body of the e-mail was modified.
+
+Note that at this point the verification will stop.
+The signed headers will not be checked, and can also not be trusted!
+
+> [!TIP]
+> In the [debug log](https://github.com/lieser/dkim_verifier/wiki/Debug#view-error-and-debug-messages)
+> this error is reported as a `DKIM_SIGERROR_CORRUPT_BH` error.
+> You can look for that if you are using a different language than than English and are unsure if
+> the translation matches this error.
+
+### What does the result "Invalid (Signature is wrong)" mean?
+
+The error `Signature is wrong` means the body is the same as the signature claims.
+But the verification of the DKIM signature then failed.
+
+The signature verification can fail because:
+
+- One of the signed headers was modified.
+- The DKIM signature itself was modified.
+- The sender changed the DKIM key since sending the e-mail.
+
+> [!NOTE]
+> This error does **not** mean the body can be trusted!
+> A malicious attacker could have modified the body hash in the DKIM signature.
+>
+> If you are however only investigating why the DKIM signature failed,
+> and assume the changed done were not malicious,
+> this strongly hints to a problem with the signed headers.
+
+> [!TIP]
+> In the [debug log](https://github.com/lieser/dkim_verifier/wiki/Debug#view-error-and-debug-messages)
+> this error is reported as a `DKIM_SIGERROR_BADSIG` error.
+> You can look for that if you are using a different language than than English and are unsure if
+> the translation matches this error.
 
 ### The add-on gives the warning `Selector tag is ill-formed`
 
