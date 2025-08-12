@@ -191,8 +191,8 @@ The signature verification can fail because:
 > A malicious attacker could have modified the body hash in the DKIM signature.
 >
 > If you are however only investigating why the DKIM signature failed,
-> and assume the changed done were not malicious,
-> this strongly hints to a problem with the signed headers or the wrong DKIM key.
+> and assume the changes done were not malicious,
+> this strongly hints to a problem with the signed headers or a changed DKIM key.
 
 > [!TIP]
 > In the [debug log](https://github.com/lieser/dkim_verifier/wiki/Debug#view-error-and-debug-messages)
