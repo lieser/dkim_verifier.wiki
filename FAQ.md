@@ -13,10 +13,11 @@
 - [DNS](#dns)
     - [The first verification after Thunderbird start takes more than 10 sec](#the-first-verification-after-thunderbird-start-takes-more-than-10-sec)
     - [DNSSEC does not work](#dnssec-does-not-work)
+    - [All verifications fail with `Error connecting to the DNS server`](#all-verifications-fail-with-error-connecting-to-the-dns-server)
 - [Policy](#policy)
     - [The add-on incorrectly says that en e-mail should be signed](#the-add-on-incorrectly-says-that-en-e-mail-should-be-signed)
 - [Linux](#linux)
-    - [\[Linux\] Verification fails with `No key found in DNS server`](#linux-verification-fails-with-no-key-found-in-dns-server)
+    - [Verification fails with `No key found in DNS server`](#verification-fails-with-no-key-found-in-dns-server)
 
 <!-- markdownlint-restore -->
 
@@ -225,6 +226,21 @@ Make sure you are using the [libunbound](./DNS#libunbound) resolver.
 The default [JavaScript DNS library](./DNS#javascript-dns-library) does not support DNSSEC.
 More info about the DNS options can be found [here](./DNS).
 
+### All verifications fail with `Error connecting to the DNS server`
+
+Make sure you have configured a DNS server that is reachable from your network.
+
+Another problem can be software that tries to intercepts DNS traffic.
+Using the [libunbound](./DNS#libunbound) resolver can potentially help,
+as it is using the more common was of connecting to the DNS server via UDP instead of TCP,
+like the default resolver does.
+
+Know software to cause problems are:
+
+- NextDNS for Windows app.
+- YogaDNS
+  - Workaround: Use the [libunbound](./DNS#libunbound) resolver.
+
 # Policy
 
 ### The add-on incorrectly says that en e-mail should be signed
@@ -250,7 +266,7 @@ explicitly saying e-mails from the domain do not have to be necessarily signed (
 
 # Linux
 
-### [Linux] Verification fails with `No key found in DNS server`
+### Verification fails with `No key found in DNS server`
 
 In some cases there is a problem with the local DNS forwarder "dnsmasq" returning no result even if the key exists.
 Disable the loading of DNS servers from the OS configuration to use a different DNS server.
