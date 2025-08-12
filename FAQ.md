@@ -232,7 +232,7 @@ Make sure you have configured a DNS server that is reachable from your network.
 
 Another problem can be software that tries to intercepts DNS traffic.
 Using the [libunbound](./DNS#libunbound) resolver can potentially help,
-as it is using the more common was of connecting to the DNS server via UDP instead of TCP,
+as it is using the more common way of connecting to the DNS server via UDP instead of TCP,
 like the default resolver does.
 
 Know software to cause problems are:
