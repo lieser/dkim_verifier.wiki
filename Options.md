@@ -213,6 +213,7 @@ are ignored while parsing the Authentication-Results header:
 - Violations done by Outlook (_since version 6.1.0_):
   - Missing authentication service identifier field (`authserv-id`).
   - `action=<...>` property name not being in the form of with a `<ptype>.<property>`.
+  - Arbitrary (not registered) result keywords (_since version 6.2.0_).
 
 _Option available since version 2.0.0._
 
