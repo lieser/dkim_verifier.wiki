@@ -42,7 +42,7 @@ To enable it, the preference must first be created.
 For this resolver to work,
 you need the [libunbound](https://nlnetlabs.nl/documentation/unbound/libunbound/) library,
 and set the correct path to it.
-See bellow for a few sample configurations for different operation systems.
+See below for a few sample configurations for different operation systems.
 
 libunbound supports DNSSEC.
 Under the advanced options, you can specify how a DKIM key that was not signed by DNSSEC should be treated.
