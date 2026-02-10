@@ -85,6 +85,8 @@ Current status of the translations:
 | ja_JP (Japanese)             | active               | @kenichisak        |
 | pl (Polish)                  | active               | @dMbski            |
 | pt_BR (Brazilian Portuguese) | active               | @D0LLYNH0          |
+| ru                           | active               | @dkartashoff       |
+| sk                           | active               | @dodog             |
 | sv_SE                        | inactive, incomplete | -                  |
 | uk (Ukrainian)               | active               | @lexxai            |
 | vi_VN (Vietnamese)           | active               | @vtvinh24          |
