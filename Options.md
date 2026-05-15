@@ -46,8 +46,9 @@ in the pop-up of the DKIM button in the e-mail header.
 
 ### Read Authentication-Results header
 
-If enabled the add-on first tries to read the DKIM, [SPF](https://en.wikipedia.org/wiki/Sender_Policy_Framework)
-and [DMARC](https://en.wikipedia.org/wiki/DMARC) results from the [Authentication-Results header](https://en.wikipedia.org/wiki/Email_authentication#Authentication-Results)
+If enabled the add-on first tries to read the DKIM, [SPF](https://en.wikipedia.org/wiki/Sender_Policy_Framework),
+[DMARC](https://en.wikipedia.org/wiki/DMARC) and [Brand Indicators for Message Identification (BIMI)](https://en.wikipedia.org/wiki/Brand_Indicators_for_Message_Identification)
+results from the [Authentication-Results header](https://en.wikipedia.org/wiki/Email_authentication#Authentication-Results)
 instead of verifying the DKIM signature.
 
 In the account specific options, this behavior can be [changed for each account](./Account-Options#read-authentication-results-header).

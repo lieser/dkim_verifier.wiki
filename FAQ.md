@@ -123,7 +123,7 @@ and compare them with your preferred diff tool.
 
 Some errors like e.g. `Signature is ill-formed` or `DKIM key is invalid` hints to it being already
 an issue on the sender side.
-Most common modifications done to the headers to not include breaking the syntax of the DKIM signature itself.
+Most common modifications done to the headers do not include breaking the syntax of the DKIM signature itself.
 
 Enable [Show detailed error reasons](https://github.com/lieser/dkim_verifier/wiki/Options#show-detailed-error-reasons)
 in the advanced options.
