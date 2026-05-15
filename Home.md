@@ -36,7 +36,7 @@ In some cases, the absence of a DKIM signature can be useful to identify scam e-
 If it is known that a certain domain is signing all its e-mails with DKIM,
 the absence of a DKIM signature is a strong indicator for a forged e-mail.
 
-> [!NOTE] Technical details
+> [!NOTE]
 > The DKIM verification is done according to [RFC 6376](https://datatracker.ietf.org/doc/html/rfc6376),
 > including the updates done by
 > [RFC 8301](https://datatracker.ietf.org/doc/html/rfc8301) and
@@ -55,7 +55,7 @@ If enabled the add-on [supports reading the following authentication checks from
 - [Brand Indicators for Message Identification (BIMI)](https://en.wikipedia.org/wiki/Brand_Indicators_for_Message_Identification)
   - This is used to potentially [show the brand icon before the From address](https://github.com/lieser/dkim_verifier/wiki/Display-Options#show-the-favicon-of-known-signing-domains-before-the-from-address).
 
-> [!NOTE] Technical details
+> [!NOTE]
 > The ARH reading is done according to [RFC 7601](https://datatracker.ietf.org/doc/html/rfc7601),
 > with partial support for [RFC 8601](https://datatracker.ietf.org/doc/html/rfc8601l).
 
